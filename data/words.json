@@ -1,115 +1,6 @@
 {
- "generated": "2026-11-28T02:54:26Z",
+ "generated": "2026-11-29T01:31:18Z",
  "days": [
-  {
-   "date": "2026-10-30",
-   "topics": [
-    "압수수색",
-    "메이저 리그 사커",
-    "머스캣",
-    "구자철",
-    "브래드 갈링하우스",
-    "수도권 광역급행철도 c노선",
-    "도경완",
-    "인텔",
-    "폐기물",
-    "붉은사막"
-   ],
-   "words": [
-    {
-     "ko": "폐기물",
-     "hanja": "廢棄物",
-     "en": "waste",
-     "grade": "",
-     "pos": "",
-     "example": "천안 폐기물처리시설 화재…5시간여 만에 큰 불길 잡아",
-     "chars": [
-      {
-       "c": "廢",
-       "hun": "폐할",
-       "eum": "폐",
-       "en": ""
-      },
-      {
-       "c": "棄",
-       "hun": "버릴",
-       "eum": "기",
-       "en": ""
-      },
-      {
-       "c": "物",
-       "hun": "물건",
-       "eum": "물",
-       "en": "thing"
-      }
-     ]
-    },
-    {
-     "ko": "평가",
-     "hanja": "評價",
-     "en": "evaluation, assessment; monetary valuation",
-     "grade": "",
-     "pos": "",
-     "example": "'충격 평가' 손흥민+메시+레반도프스키 사실상 K리그서 뛰는 수준...헝가리-키프로스-폴란드보다 낮은 MLS",
-     "chars": [
-      {
-       "c": "評",
-       "hun": "평할",
-       "eum": "평",
-       "en": ""
-      },
-      {
-       "c": "價",
-       "hun": "값",
-       "eum": "가",
-       "en": "price"
-      }
-     ]
-    },
-    {
-     "ko": "감독",
-     "hanja": "監督",
-     "en": "direction, supervision; the director of a cinematic or theatrical production",
-     "grade": "",
-     "pos": "",
-     "example": "제주SK, 구자철 감독 선임 개입·부당 이익 의혹 정면 반박",
-     "chars": [
-      {
-       "c": "監",
-       "hun": "볼",
-       "eum": "감",
-       "en": ""
-      },
-      {
-       "c": "督",
-       "hun": "살필",
-       "eum": "독",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "나다",
-     "hanja": "",
-     "en": "to be born; to appear, arise, occur, take place",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-10-31",
    "topics": [
@@ -5296,6 +5187,239 @@
      "ko": "올리다",
      "hanja": "",
      "en": "to raise, to increase; to record, to enter",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "topics": [
+    "공매도",
+    "연금",
+    "테슬라",
+    "lpga",
+    "배우",
+    "사랑이 온다",
+    "예산",
+    "휴온스 pba 챔피언십",
+    "조선민주주의인민공화국",
+    "통일부 정례브리핑"
+   ],
+   "words": [
+    {
+     "ko": "장애인",
+     "hanja": "",
+     "en": "the disabled",
+     "grade": "",
+     "pos": "",
+     "example": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
+     "chars": []
+    },
+    {
+     "ko": "공매도",
+     "hanja": "空賣渡",
+     "en": "short selling, short sale, short",
+     "grade": "",
+     "pos": "",
+     "example": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
+     "chars": [
+      {
+       "c": "空",
+       "hun": "빌",
+       "eum": "공",
+       "en": "empty; sky"
+      },
+      {
+       "c": "賣",
+       "hun": "팔",
+       "eum": "매",
+       "en": "sell"
+      },
+      {
+       "c": "渡",
+       "hun": "건널",
+       "eum": "도",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "당국",
+     "hanja": "當局",
+     "en": "authorities",
+     "grade": "",
+     "pos": "",
+     "example": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
+     "chars": [
+      {
+       "c": "當",
+       "hun": "마땅할",
+       "eum": "당",
+       "en": ""
+      },
+      {
+       "c": "局",
+       "hun": "판",
+       "eum": "국",
+       "en": "office, bureau"
+      }
+     ]
+    },
+    {
+     "ko": "순찰",
+     "hanja": "巡察",
+     "en": "patrol",
+     "grade": "",
+     "pos": "",
+     "example": "순찰 중 근무지 벗어나 족구한 경찰관…정직 불복 소송서 ‘패소’",
+     "chars": [
+      {
+       "c": "巡",
+       "hun": "돌",
+       "eum": "순",
+       "en": ""
+      },
+      {
+       "c": "察",
+       "hun": "살필",
+       "eum": "찰",
+       "en": "examine"
+      }
+     ]
+    },
+    {
+     "ko": "동원",
+     "hanja": "動員",
+     "en": "mobilization",
+     "grade": "",
+     "pos": "",
+     "example": "이 대통령 “AI 경쟁서 한 걸음 앞서야 선도국가…모든 역량 동원할 것”",
+     "chars": [
+      {
+       "c": "動",
+       "hun": "움직일",
+       "eum": "동",
+       "en": "move"
+      },
+      {
+       "c": "員",
+       "hun": "인원",
+       "eum": "원",
+       "en": "member"
+      }
+     ]
+    },
+    {
+     "ko": "관하다",
+     "hanja": "",
+     "en": "to be in relation to, with regard to",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "재판",
+     "hanja": "裁判",
+     "en": "trial",
+     "grade": "",
+     "pos": "",
+     "example": "국힘, 대전서 규탄대회…“재판재개는 국민 발포명령, 靑으로 진격”",
+     "chars": [
+      {
+       "c": "裁",
+       "hun": "마를",
+       "eum": "재",
+       "en": ""
+      },
+      {
+       "c": "判",
+       "hun": "판단할",
+       "eum": "판",
+       "en": "judge"
+      }
+     ]
+    },
+    {
+     "ko": "방지",
+     "hanja": "防止",
+     "en": "prevention",
+     "grade": "",
+     "pos": "",
+     "example": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
+     "chars": [
+      {
+       "c": "防",
+       "hun": "막을",
+       "eum": "방",
+       "en": "defend"
+      },
+      {
+       "c": "止",
+       "hun": "그칠",
+       "eum": "지",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "격차",
+     "hanja": "格差",
+     "en": "gap",
+     "grade": "",
+     "pos": "",
+     "example": "“더 넣은 돈은 0원인데, 노후자금 1.3억 껑충”…은퇴 시 수익률 2%p 격차",
+     "chars": [
+      {
+       "c": "格",
+       "hun": "격식",
+       "eum": "격",
+       "en": "standard, rule"
+      },
+      {
+       "c": "差",
+       "hun": "다를",
+       "eum": "차",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "멈추다",
+     "hanja": "",
+     "en": "to stop; to halt",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "키우다",
+     "hanja": "",
+     "en": "to rear; to raise; to cultivate",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "치다",
+     "hanja": "",
+     "en": "to hit, to beat, to strike, to slap, to pound; to play",
      "grade": "",
      "pos": "",
      "example": "",
