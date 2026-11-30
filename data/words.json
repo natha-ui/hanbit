@@ -1,263 +1,6 @@
 {
- "generated": "2026-11-29T01:31:18Z",
+ "generated": "2026-11-30T02:08:36Z",
  "days": [
-  {
-   "date": "2026-10-31",
-   "topics": [
-    "우주선",
-    "lcs",
-    "직장폐쇄",
-    "테슬라",
-    "증여",
-    "포스코노동조합",
-    "실업급여",
-    "박서진",
-    "이수현",
-    "김재중"
-   ],
-   "words": [
-    {
-     "ko": "위기",
-     "hanja": "危機",
-     "en": "crisis; impending danger",
-     "grade": "",
-     "pos": "",
-     "example": "WS 우승 기쁨도 잠시… 밀워키, 직장폐쇄 위기",
-     "chars": [
-      {
-       "c": "危",
-       "hun": "위태할",
-       "eum": "위",
-       "en": ""
-      },
-      {
-       "c": "機",
-       "hun": "틀",
-       "eum": "기",
-       "en": "machine"
-      }
-     ]
-    },
-    {
-     "ko": "환불",
-     "hanja": "還拂",
-     "en": "refund",
-     "grade": "",
-     "pos": "",
-     "example": "’테슬라 완전자율주행 환불 요구’ 차주들 패소",
-     "chars": [
-      {
-       "c": "還",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "拂",
-       "hun": "떨칠",
-       "eum": "불",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "실업",
-     "hanja": "失業",
-     "en": "unemployment; industry, business",
-     "grade": "",
-     "pos": "",
-     "example": "\"실업급여로 일본 놀러 왔어\"…강레오, 철없는 청년들에 폭발",
-     "chars": [
-      {
-       "c": "失",
-       "hun": "잃을",
-       "eum": "실",
-       "en": ""
-      },
-      {
-       "c": "業",
-       "hun": "업",
-       "eum": "업",
-       "en": "work, business"
-      }
-     ]
-    },
-    {
-     "ko": "급여",
-     "hanja": "給與",
-     "en": "allowance; grant; pay; wages",
-     "grade": "",
-     "pos": "",
-     "example": "\"실업급여로 일본 놀러 왔어\"…강레오, 철없는 청년들에 폭발",
-     "chars": [
-      {
-       "c": "給",
-       "hun": "줄",
-       "eum": "급",
-       "en": "give"
-      },
-      {
-       "c": "與",
-       "hun": "더불",
-       "eum": "여",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "드론",
-     "hanja": "",
-     "en": "drone",
-     "grade": "",
-     "pos": "",
-     "example": "사우디 \"성지 메카 상공서 후티 드론 격추\"…후티는 부인(종합)",
-     "chars": []
-    },
-    {
-     "ko": "교황",
-     "hanja": "敎皇",
-     "en": "the Pope",
-     "grade": "",
-     "pos": "",
-     "example": "시카고 출신 레오 14세, 교황 최초로 美 선거에 투표(종합)",
-     "chars": [
-      {
-       "c": "敎",
-       "hun": "가르칠",
-       "eum": "교",
-       "en": "teach"
-      },
-      {
-       "c": "皇",
-       "hun": "임금",
-       "eum": "황",
-       "en": "emperor"
-      }
-     ]
-    },
-    {
-     "ko": "참여",
-     "hanja": "參與",
-     "en": "participation",
-     "grade": "",
-     "pos": "",
-     "example": "트럼프와 각 세운 레오 교황, 美중간선거 우편투표 참여",
-     "chars": [
-      {
-       "c": "參",
-       "hun": "참여할",
-       "eum": "참",
-       "en": ""
-      },
-      {
-       "c": "與",
-       "hun": "더불",
-       "eum": "여",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "무죄",
-     "hanja": "無罪",
-     "en": "innocence",
-     "grade": "",
-     "pos": "",
-     "example": "‘김건희 로저비비에 선물’ 김기현 무죄·아내 유죄…1심 판결 왜 엇갈렸나",
-     "chars": [
-      {
-       "c": "無",
-       "hun": "없을",
-       "eum": "무",
-       "en": "none"
-      },
-      {
-       "c": "罪",
-       "hun": "허물",
-       "eum": "죄",
-       "en": "crime, fault"
-      }
-     ]
-    },
-    {
-     "ko": "중요",
-     "hanja": "重要",
-     "en": "the state of being important; importance",
-     "grade": "",
-     "pos": "",
-     "example": "이 대통령 “다문화가정 구별보다 통합이 더 중요…토론 기대”",
-     "chars": [
-      {
-       "c": "重",
-       "hun": "무거울",
-       "eum": "중",
-       "en": "heavy; important"
-      },
-      {
-       "c": "要",
-       "hun": "요긴할",
-       "eum": "요",
-       "en": "need, important"
-      }
-     ]
-    },
-    {
-     "ko": "형사",
-     "hanja": "刑事",
-     "en": "detective",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": [
-      {
-       "c": "刑",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "事",
-       "hun": "일",
-       "eum": "사",
-       "en": "matter, affair"
-      }
-     ]
-    },
-    {
-     "ko": "요격",
-     "hanja": "邀擊",
-     "en": "intercept",
-     "grade": "",
-     "pos": "",
-     "example": "美정보국 \"中, 위성요격무기 배치할듯…美동맹 위성도 공격대상\"",
-     "chars": [
-      {
-       "c": "邀",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "擊",
-       "hun": "칠",
-       "eum": "격",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-01",
    "topics": [
@@ -5424,6 +5167,144 @@
      "pos": "",
      "example": "",
      "chars": []
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "topics": [
+    "위장 결혼",
+    "인천광역시의회",
+    "김세진",
+    "부산 도시철도",
+    "대한민국 국회 법제사법위원회",
+    "토론토 블루제이스",
+    "원자력 발전소",
+    "보험회사",
+    "농지",
+    "페루"
+   ],
+   "words": [
+    {
+     "ko": "방문",
+     "hanja": "訪問",
+     "en": "visit; visiting; door of a room",
+     "grade": "",
+     "pos": "",
+     "example": "中 \"김정은, 시진핑 초청으로 중국 국빈방문 예정\"(종합)",
+     "chars": [
+      {
+       "c": "訪",
+       "hun": "찾을",
+       "eum": "방",
+       "en": ""
+      },
+      {
+       "c": "問",
+       "hun": "물을",
+       "eum": "문",
+       "en": "ask"
+      }
+     ]
+    },
+    {
+     "ko": "의회",
+     "hanja": "議會",
+     "en": "parliament; congress",
+     "grade": "",
+     "pos": "",
+     "example": "인천시의회 행안위, 소방관 모욕 발언 논란에 “사실 왜곡...정정·공식 사과해야”",
+     "chars": [
+      {
+       "c": "議",
+       "hun": "의논할",
+       "eum": "의",
+       "en": "discuss"
+      },
+      {
+       "c": "會",
+       "hun": "모일",
+       "eum": "회",
+       "en": "meet, gather"
+      }
+     ]
+    },
+    {
+     "ko": "위장",
+     "hanja": "僞裝",
+     "en": "camouflage, disguise; stomach",
+     "grade": "",
+     "pos": "",
+     "example": "“우크라이나 남성들 징집 피하려 장모와 위장결혼까지”",
+     "chars": [
+      {
+       "c": "僞",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "裝",
+       "hun": "꾸밀",
+       "eum": "장",
+       "en": "equip"
+      }
+     ]
+    },
+    {
+     "ko": "모욕",
+     "hanja": "侮辱",
+     "en": "insult",
+     "grade": "",
+     "pos": "",
+     "example": "인천시의원, 소방공무원에 “놈” 모욕성 발언 논란",
+     "chars": [
+      {
+       "c": "侮",
+       "hun": "업신여길",
+       "eum": "모",
+       "en": ""
+      },
+      {
+       "c": "辱",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "마술",
+     "hanja": "魔術",
+     "en": "magic (performance magic, illusionary trick, unlike ); equestrianism, equestrian skills, horsemanship",
+     "grade": "",
+     "pos": "",
+     "example": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
+     "chars": [
+      {
+       "c": "魔",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "術",
+       "hun": "재주",
+       "eum": "술",
+       "en": "skill, art"
+      }
+     ]
     }
    ],
    "stories": [],
