@@ -1,131 +1,6 @@
 {
- "generated": "2026-12-01T09:32:12Z",
+ "generated": "2026-12-02T16:21:57Z",
  "days": [
-  {
-   "date": "2026-11-02",
-   "topics": [
-    "카를로스 알카라스",
-    "빈오픈 첫 우승컵 들어 올린 알카라스",
-    "중대범죄수사청",
-    "휴고 칼데라노",
-    "비트코인",
-    "구미시",
-    "지소연",
-    "사학연금",
-    "김호령",
-    "[사진]아쉬운 김호령 - 머니투데이"
-   ],
-   "words": [
-    {
-     "ko": "구속",
-     "hanja": "拘束",
-     "en": "arrest; detention; restriction; confinement",
-     "grade": "",
-     "pos": "",
-     "example": "대혼란 없었지만… 중수청, 종이 수사기록 ‘배달’하고 구속 5건",
-     "chars": [
-      {
-       "c": "拘",
-       "hun": "잡을",
-       "eum": "구",
-       "en": ""
-      },
-      {
-       "c": "束",
-       "hun": "묶을",
-       "eum": "속",
-       "en": "bind"
-      }
-     ]
-    },
-    {
-     "ko": "진출",
-     "hanja": "進出",
-     "en": "advancement",
-     "grade": "",
-     "pos": "",
-     "example": "'끈질긴 선수' 드미노, 세계 1위 즈베레프 꺾고 비엔나 결승 진출",
-     "chars": [
-      {
-       "c": "進",
-       "hun": "나아갈",
-       "eum": "진",
-       "en": "advance"
-      },
-      {
-       "c": "出",
-       "hun": "날",
-       "eum": "출",
-       "en": "go out"
-      }
-     ]
-    },
-    {
-     "ko": "해커",
-     "hanja": "",
-     "en": "hacker",
-     "grade": "",
-     "pos": "",
-     "example": "北해커가 훔친 비트코인, 테슬라 보유량 추월…北연간 수출액 3배",
-     "chars": []
-    },
-    {
-     "ko": "대상",
-     "hanja": "隊商",
-     "en": "caravan; target; object",
-     "grade": "",
-     "pos": "",
-     "example": "포스코노조, 7일 조합원 대상 임금교섭 잠정 합의안 찬반투표",
-     "chars": [
-      {
-       "c": "隊",
-       "hun": "떼",
-       "eum": "대",
-       "en": ""
-      },
-      {
-       "c": "商",
-       "hun": "장사",
-       "eum": "상",
-       "en": "trade"
-      }
-     ]
-    },
-    {
-     "ko": "임금",
-     "hanja": "賃金",
-     "en": "king; monarch; wages",
-     "grade": "",
-     "pos": "",
-     "example": "포스코노조, 7일 조합원 대상 임금교섭 잠정 합의안 찬반투표",
-     "chars": [
-      {
-       "c": "賃",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "金",
-       "hun": "쇠",
-       "eum": "금",
-       "en": "metal; gold (also the surname 김)"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-03",
    "topics": [
@@ -5139,6 +5014,137 @@
       },
       {
        "c": "讀",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "topics": [
+    "서울지하철",
+    "박수홍",
+    "선박",
+    "저스틴",
+    "삼성디스플레이",
+    "박보검",
+    "파울루 벤투",
+    "베스티",
+    "박윤영",
+    "spotify wrapped"
+   ],
+   "words": [
+    {
+     "ko": "통과",
+     "hanja": "通過",
+     "en": "passage; pass",
+     "grade": "",
+     "pos": "",
+     "example": "與, 예산안 통과에 \"하루라도 빨리 민생 어려움 덜겠다\"",
+     "chars": [
+      {
+       "c": "通",
+       "hun": "통할",
+       "eum": "통",
+       "en": "pass through"
+      },
+      {
+       "c": "過",
+       "hun": "지날",
+       "eum": "과",
+       "en": "pass; mistake"
+      }
+     ]
+    },
+    {
+     "ko": "위원장",
+     "hanja": "委員長",
+     "en": "The chairman or chairwoman of a committee",
+     "grade": "",
+     "pos": "",
+     "example": "李대통령, 김용범 자본시장대전환위원장에 \"대통령에 직보하라\"",
+     "chars": [
+      {
+       "c": "委",
+       "hun": "맡길",
+       "eum": "위",
+       "en": ""
+      },
+      {
+       "c": "員",
+       "hun": "인원",
+       "eum": "원",
+       "en": "member"
+      },
+      {
+       "c": "長",
+       "hun": "긴",
+       "eum": "장",
+       "en": "long; eldest; chief"
+      }
+     ]
+    },
+    {
+     "ko": "리그",
+     "hanja": "",
+     "en": "league",
+     "grade": "",
+     "pos": "",
+     "example": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
+     "chars": []
+    },
+    {
+     "ko": "처리",
+     "hanja": "處理",
+     "en": "processing; handling; dealing with",
+     "grade": "",
+     "pos": "",
+     "example": "국힘, 예산안 처리에 \"아쉽지만 나름 최선\"…일각 \"與에 들러리\"",
+     "chars": [
+      {
+       "c": "處",
+       "hun": "곳",
+       "eum": "처",
+       "en": "place; deal with"
+      },
+      {
+       "c": "理",
+       "hun": "다스릴",
+       "eum": "리",
+       "en": "reason, principle"
+      }
+     ]
+    },
+    {
+     "ko": "보검",
+     "hanja": "寶劍",
+     "en": "a treasured sword",
+     "grade": "",
+     "pos": "",
+     "example": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…“즉시 중단”",
+     "chars": [
+      {
+       "c": "寶",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "劍",
        "hun": "",
        "eum": "",
        "en": ""
