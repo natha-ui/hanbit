@@ -1,259 +1,6 @@
 {
- "generated": "2026-12-02T16:21:57Z",
+ "generated": "2026-12-03T20:41:25Z",
  "days": [
-  {
-   "date": "2026-11-03",
-   "topics": [
-    "상속세",
-    "박지선",
-    "띠별 운세",
-    "지밀 레니 얼",
-    "비야 디",
-    "미스트롯4",
-    "말자쇼",
-    "래블업",
-    "양주시",
-    "리센느 컴백"
-   ],
-   "words": [
-    {
-     "ko": "개최",
-     "hanja": "開催",
-     "en": "holding a conference or event",
-     "grade": "",
-     "pos": "",
-     "example": "양주시, ‘2026년 사회복지박람회’ 성황리 개최",
-     "chars": [
-      {
-       "c": "開",
-       "hun": "열",
-       "eum": "개",
-       "en": "open"
-      },
-      {
-       "c": "催",
-       "hun": "재촉할",
-       "eum": "최",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "산업",
-     "hanja": "産業",
-     "en": "industry",
-     "grade": "",
-     "pos": "",
-     "example": "의정부시, 9일 첨단산업 클러스터 비전 발표",
-     "chars": [
-      {
-       "c": "産",
-       "hun": "낳을",
-       "eum": "산",
-       "en": "produce"
-      },
-      {
-       "c": "業",
-       "hun": "업",
-       "eum": "업",
-       "en": "work, business"
-      }
-     ]
-    },
-    {
-     "ko": "중앙",
-     "hanja": "中央",
-     "en": "center, middle; central, primary",
-     "grade": "",
-     "pos": "",
-     "example": "아산 음봉고 신설 교육부 중앙투자심사 통과…2030년 개교",
-     "chars": [
-      {
-       "c": "中",
-       "hun": "가운데",
-       "eum": "중",
-       "en": "middle"
-      },
-      {
-       "c": "央",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "이달",
-     "hanja": "",
-     "en": "this month",
-     "grade": "",
-     "pos": "",
-     "example": "복지부, 이달 말까지 '간병인력 표준교육과정' 참가자 모집",
-     "chars": []
-    },
-    {
-     "ko": "카페",
-     "hanja": "",
-     "en": "coffee shop, café",
-     "grade": "",
-     "pos": "",
-     "example": "BTS 지민 부친 카페, 내년 영업 종료",
-     "chars": []
-    },
-    {
-     "ko": "시행",
-     "hanja": "施行",
-     "en": "execution, carrying out",
-     "grade": "",
-     "pos": "",
-     "example": "외교부 \"대통령 내외 등 여권 재발급 조치 시행 중\"",
-     "chars": [
-      {
-       "c": "施",
-       "hun": "베풀",
-       "eum": "시",
-       "en": ""
-      },
-      {
-       "c": "行",
-       "hun": "다닐",
-       "eum": "행",
-       "en": "go, act"
-      }
-     ]
-    },
-    {
-     "ko": "사실",
-     "hanja": "事實",
-     "en": "fact, reality, truth; in fact, actually",
-     "grade": "",
-     "pos": "",
-     "example": "'오세훈 한강버스 허위사실 공표' 고발 박주민 의원 경찰 출석(종합)",
-     "chars": [
-      {
-       "c": "事",
-       "hun": "일",
-       "eum": "사",
-       "en": "matter, affair"
-      },
-      {
-       "c": "實",
-       "hun": "열매",
-       "eum": "실",
-       "en": "fruit; real"
-      }
-     ]
-    },
-    {
-     "ko": "알리다",
-     "hanja": "",
-     "en": "to inform, to announce, to make known",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    },
-    {
-     "ko": "식품",
-     "hanja": "食品",
-     "en": "groceries; foodstuffs",
-     "grade": "",
-     "pos": "",
-     "example": "경남도 특사경, 미신고 식품접객 피시방·펫카페 등 7곳 적발",
-     "chars": [
-      {
-       "c": "食",
-       "hun": "밥",
-       "eum": "식",
-       "en": "food; eat"
-      },
-      {
-       "c": "品",
-       "hun": "물건",
-       "eum": "품",
-       "en": "goods; quality"
-      }
-     ]
-    },
-    {
-     "ko": "수산",
-     "hanja": "水産",
-     "en": "marine products",
-     "grade": "",
-     "pos": "",
-     "example": "해수부, 부산서 해양수산 국제협력 콘퍼런스",
-     "chars": [
-      {
-       "c": "水",
-       "hun": "물",
-       "eum": "수",
-       "en": "water"
-      },
-      {
-       "c": "産",
-       "hun": "낳을",
-       "eum": "산",
-       "en": "produce"
-      }
-     ]
-    },
-    {
-     "ko": "종료",
-     "hanja": "終了",
-     "en": "end, close, conclusion",
-     "grade": "",
-     "pos": "",
-     "example": "BTS 지민 부친 카페, 내년 영업 종료",
-     "chars": [
-      {
-       "c": "終",
-       "hun": "마칠",
-       "eum": "종",
-       "en": ""
-      },
-      {
-       "c": "了",
-       "hun": "마칠",
-       "eum": "료",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "국산",
-     "hanja": "國産",
-     "en": "domestic product; home product",
-     "grade": "",
-     "pos": "",
-     "example": "'이럴 거면 그냥 국산차 탈걸'…BYD 차주들 비명 터졌다",
-     "chars": [
-      {
-       "c": "國",
-       "hun": "나라",
-       "eum": "국",
-       "en": "country"
-      },
-      {
-       "c": "産",
-       "hun": "낳을",
-       "eum": "산",
-       "en": "produce"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-04",
    "topics": [
@@ -2670,8 +2417,8 @@
       },
       {
        "c": "戒",
-       "hun": "",
-       "eum": "",
+       "hun": "경계할",
+       "eum": "계",
        "en": ""
       }
      ]
@@ -5148,6 +4895,150 @@
        "hun": "",
        "eum": "",
        "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "topics": [
+    "양민혁",
+    "포포투",
+    "토트넘 대 풀럼",
+    "주거",
+    "탄핵",
+    "젠슨 황",
+    "조명우",
+    "슈퍼맨이 돌아왔다",
+    "북악산",
+    "페덱"
+   ],
+   "words": [
+    {
+     "ko": "계엄",
+     "hanja": "戒嚴",
+     "en": "martial law",
+     "grade": "",
+     "pos": "",
+     "example": "'계엄 2년' 옹호 집회 잇달아…시민들 \"역사 거꾸로 가나\"(종합)",
+     "chars": [
+      {
+       "c": "戒",
+       "hun": "경계할",
+       "eum": "계",
+       "en": ""
+      },
+      {
+       "c": "嚴",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "주거",
+     "hanja": "住居",
+     "en": "dwelling; abode",
+     "grade": "",
+     "pos": "",
+     "example": "IPARK현대산업개발, 서울시와 주거 취약가구 겨울나기 지원",
+     "chars": [
+      {
+       "c": "住",
+       "hun": "살",
+       "eum": "주",
+       "en": "live, dwell"
+      },
+      {
+       "c": "居",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "청문회",
+     "hanja": "聽聞會",
+     "en": "(public) hearing",
+     "grade": "",
+     "pos": "",
+     "example": "한국선 의원들 공방만 몇 시간... 젠슨 황 청문회로 본 美 국회",
+     "chars": [
+      {
+       "c": "聽",
+       "hun": "들을",
+       "eum": "청",
+       "en": ""
+      },
+      {
+       "c": "聞",
+       "hun": "들을",
+       "eum": "문",
+       "en": "hear"
+      },
+      {
+       "c": "會",
+       "hun": "모일",
+       "eum": "회",
+       "en": "meet, gather"
+      }
+     ]
+    },
+    {
+     "ko": "취약",
+     "hanja": "脆弱",
+     "en": "vulnerability; destructibility",
+     "grade": "",
+     "pos": "",
+     "example": "IPARK현대산업개발, 서울시와 주거 취약가구 겨울나기 지원",
+     "chars": [
+      {
+       "c": "脆",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "弱",
+       "hun": "약할",
+       "eum": "약",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "장교",
+     "hanja": "將校",
+     "en": "officer",
+     "grade": "",
+     "pos": "",
+     "example": "후티 \"사우디 군기지 시리아 장교 사망은 우리 공격 결과\"",
+     "chars": [
+      {
+       "c": "將",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "校",
+       "hun": "학교",
+       "eum": "교",
+       "en": "school"
       }
      ]
     }
