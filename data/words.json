@@ -1,268 +1,6 @@
 {
- "generated": "2026-12-03T20:41:25Z",
+ "generated": "2026-12-05T02:36:54Z",
  "days": [
-  {
-   "date": "2026-11-04",
-   "topics": [
-    "정년",
-    "권오중",
-    "외환시장",
-    "여객선",
-    "기상",
-    "제민 일보",
-    "비행기"
-   ],
-   "words": [
-    {
-     "ko": "초반",
-     "hanja": "初盤",
-     "en": "the early phase; the opening part",
-     "grade": "",
-     "pos": "",
-     "example": "(서울=연합뉴스) 임은진 기자 = 코스피가 4일 미국 증시에서 기술주가 반등한 데 힘입어 장 초반 상승세를 보이고 있다.",
-     "chars": [
-      {
-       "c": "初",
-       "hun": "처음",
-       "eum": "초",
-       "en": ""
-      },
-      {
-       "c": "盤",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "증가",
-     "hanja": "增加",
-     "en": "growth, increase",
-     "grade": "",
-     "pos": "",
-     "example": "전국 교육감 \"교부금 5% 넘게 늘면 초과 증가분 3분의 2 국가에\"",
-     "chars": [
-      {
-       "c": "增",
-       "hun": "더할",
-       "eum": "증",
-       "en": ""
-      },
-      {
-       "c": "加",
-       "hun": "더할",
-       "eum": "가",
-       "en": "add"
-      }
-     ]
-    },
-    {
-     "ko": "부담",
-     "hanja": "負擔",
-     "en": "burden",
-     "grade": "",
-     "pos": "",
-     "example": "'편도 1500원' i-바다패스 후퇴…시민 부담 최대 10배",
-     "chars": [
-      {
-       "c": "負",
-       "hun": "질",
-       "eum": "부",
-       "en": "bear; owe"
-      },
-      {
-       "c": "擔",
-       "hun": "멜",
-       "eum": "담",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "스프레이",
-     "hanja": "",
-     "en": "spray; spray , sprayer, atomizer",
-     "grade": "",
-     "pos": "",
-     "example": "\"발냄새 못 참겠네\"…美 유명 여가수, 팔걸이 차지한 맨발에 스프레이 '칙'",
-     "chars": []
-    },
-    {
-     "ko": "신고",
-     "hanja": "申告",
-     "en": "report, declaration",
-     "grade": "",
-     "pos": "",
-     "example": "'자영업자 폐업 신고 한 번에'…충주시, 원스톱 서비스 운영",
-     "chars": [
-      {
-       "c": "申",
-       "hun": "펼칠",
-       "eum": "신",
-       "en": ""
-      },
-      {
-       "c": "告",
-       "hun": "고할",
-       "eum": "고",
-       "en": "tell, announce"
-      }
-     ]
-    },
-    {
-     "ko": "남서부",
-     "hanja": "南西部",
-     "en": "southwest (of ...)",
-     "grade": "",
-     "pos": "",
-     "example": "남서부부터 ‘비 소식’, 내일 전국 확대…토요일 아침 ‘영하’",
-     "chars": [
-      {
-       "c": "南",
-       "hun": "남녘",
-       "eum": "남",
-       "en": "south"
-      },
-      {
-       "c": "西",
-       "hun": "서녘",
-       "eum": "서",
-       "en": "west"
-      },
-      {
-       "c": "部",
-       "hun": "떼",
-       "eum": "부",
-       "en": "part, section"
-      }
-     ]
-    },
-    {
-     "ko": "영하",
-     "hanja": "零下",
-     "en": "temperature below zero",
-     "grade": "",
-     "pos": "",
-     "example": "남서부부터 ‘비 소식’, 내일 전국 확대…토요일 아침 ‘영하’",
-     "chars": [
-      {
-       "c": "零",
-       "hun": "떨어질",
-       "eum": "령",
-       "en": ""
-      },
-      {
-       "c": "下",
-       "hun": "아래",
-       "eum": "하",
-       "en": "down, below"
-      }
-     ]
-    },
-    {
-     "ko": "출범",
-     "hanja": "出帆",
-     "en": "a ship's departure from a port; establishment",
-     "grade": "",
-     "pos": "",
-     "example": "‘우여곡절’ 2공항 갈등조정협의회 출범…찬성 단체 ‘반발’",
-     "chars": [
-      {
-       "c": "出",
-       "hun": "날",
-       "eum": "출",
-       "en": "go out"
-      },
-      {
-       "c": "帆",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "승객",
-     "hanja": "乘客",
-     "en": "passenger",
-     "grade": "",
-     "pos": "",
-     "example": "\"발냄새 너무 심해\"…유명 여가수, 비행기 뒷좌석 승객 발에 스프레이 칙~",
-     "chars": [
-      {
-       "c": "乘",
-       "hun": "탈",
-       "eum": "승",
-       "en": "ride; multiply"
-      },
-      {
-       "c": "客",
-       "hun": "손",
-       "eum": "객",
-       "en": "guest"
-      }
-     ]
-    },
-    {
-     "ko": "사무소",
-     "hanja": "事務所",
-     "en": "office",
-     "grade": "",
-     "pos": "",
-     "example": "전남광주 공공기관 통합 난항…존속법인·주사무소 등 이견",
-     "chars": [
-      {
-       "c": "事",
-       "hun": "일",
-       "eum": "사",
-       "en": "matter, affair"
-      },
-      {
-       "c": "務",
-       "hun": "힘쓸",
-       "eum": "무",
-       "en": ""
-      },
-      {
-       "c": "所",
-       "hun": "바",
-       "eum": "소",
-       "en": "place"
-      }
-     ]
-    },
-    {
-     "ko": "이벤트",
-     "hanja": "",
-     "en": "event",
-     "grade": "",
-     "pos": "",
-     "example": "[여행소식] 썬푸꾸옥항공, 취항 1주년 항공권 할인 등 이벤트",
-     "chars": []
-    },
-    {
-     "ko": "빼돌리다",
-     "hanja": "",
-     "en": "to secretly take a person or object out and move or hide it elsewhere; to smuggle out; to skim off; to divert",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-05",
    "topics": [
@@ -5039,6 +4777,128 @@
        "hun": "학교",
        "eum": "교",
        "en": "school"
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "topics": [
+    "이란",
+    "학교 폭력",
+    "방탄소년단",
+    "땅집고",
+    "정동영",
+    "기자간담회하는 강경화 주미대사",
+    "이혜영",
+    "영공",
+    "킨텍스",
+    "비상계엄"
+   ],
+   "words": [
+    {
+     "ko": "폭력",
+     "hanja": "暴力",
+     "en": "violence",
+     "grade": "",
+     "pos": "",
+     "example": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+     "chars": [
+      {
+       "c": "暴",
+       "hun": "나타날",
+       "eum": "폭",
+       "en": ""
+      },
+      {
+       "c": "力",
+       "hun": "힘",
+       "eum": "력",
+       "en": "strength"
+      }
+     ]
+    },
+    {
+     "ko": "심리",
+     "hanja": "心理",
+     "en": "psychology, mentality; in one's heart, in one's mind",
+     "grade": "",
+     "pos": "",
+     "example": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+     "chars": [
+      {
+       "c": "心",
+       "hun": "마음",
+       "eum": "심",
+       "en": "heart, mind"
+      },
+      {
+       "c": "理",
+       "hun": "다스릴",
+       "eum": "리",
+       "en": "reason, principle"
+      }
+     ]
+    },
+    {
+     "ko": "해협",
+     "hanja": "海峽",
+     "en": "strait; channel",
+     "grade": "",
+     "pos": "",
+     "example": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+     "chars": [
+      {
+       "c": "海",
+       "hun": "바다",
+       "eum": "해",
+       "en": "sea"
+      },
+      {
+       "c": "峽",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "조종사",
+     "hanja": "操縱士",
+     "en": "pilot",
+     "grade": "",
+     "pos": "",
+     "example": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+     "chars": [
+      {
+       "c": "操",
+       "hun": "잡을",
+       "eum": "조",
+       "en": ""
+      },
+      {
+       "c": "縱",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "士",
+       "hun": "선비",
+       "eum": "사",
+       "en": ""
       }
      ]
     }
