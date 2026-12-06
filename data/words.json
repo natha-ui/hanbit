@@ -1,184 +1,6 @@
 {
- "generated": "2026-12-05T02:36:54Z",
+ "generated": "2026-12-06T01:52:00Z",
  "days": [
-  {
-   "date": "2026-11-05",
-   "topics": [
-    "lg그룹",
-    "디트로이트 대 필라데피아",
-    "젠지",
-    "한국대학신문",
-    "엔씨",
-    "매일경제",
-    "kia 타이거즈",
-    "이혼 소송",
-    "hd현대중공업",
-    "이자"
-   ],
-   "words": [
-    {
-     "ko": "나누다",
-     "hanja": "",
-     "en": "to divide (into pieces); to split up; to divide",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    },
-    {
-     "ko": "신규",
-     "hanja": "新規",
-     "en": "new regulation; new",
-     "grade": "",
-     "pos": "",
-     "example": "엔씨, '길드워' 20년 만의 신규 콘텐츠 '애프터라이프' 내년 1월 출시",
-     "chars": [
-      {
-       "c": "新",
-       "hun": "새",
-       "eum": "신",
-       "en": "new"
-      },
-      {
-       "c": "規",
-       "hun": "법",
-       "eum": "규",
-       "en": "rule"
-      }
-     ]
-    },
-    {
-     "ko": "혐의",
-     "hanja": "嫌疑",
-     "en": "suspicion, charge, accusation",
-     "grade": "",
-     "pos": "",
-     "example": "국회의원 활동 홍보 혐의 김형찬 전 부산 강서구청장 기소",
-     "chars": [
-      {
-       "c": "嫌",
-       "hun": "싫어할",
-       "eum": "혐",
-       "en": ""
-      },
-      {
-       "c": "疑",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "개선",
-     "hanja": "改善",
-     "en": "reform or improvement in general; a triumphant return",
-     "grade": "",
-     "pos": "",
-     "example": "'안전인력 충원·처우개선'…김포시-김포골드라인 노조 간담회",
-     "chars": [
-      {
-       "c": "改",
-       "hun": "고칠",
-       "eum": "개",
-       "en": ""
-      },
-      {
-       "c": "善",
-       "hun": "착할",
-       "eum": "선",
-       "en": "good"
-      }
-     ]
-    },
-    {
-     "ko": "그룹",
-     "hanja": "",
-     "en": "group; group",
-     "grade": "",
-     "pos": "",
-     "example": "LG그룹, 연말 CEO 쇄신 예고…실적·사업 재편·세대교체",
-     "chars": []
-    },
-    {
-     "ko": "영향",
-     "hanja": "影響",
-     "en": "influence; effect",
-     "grade": "",
-     "pos": "",
-     "example": "수도권 분양가 1년 새 25.7% 올라… 공사비 증가 영향",
-     "chars": [
-      {
-       "c": "影",
-       "hun": "그림자",
-       "eum": "영",
-       "en": ""
-      },
-      {
-       "c": "響",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "이혼",
-     "hanja": "離婚",
-     "en": "divorce (legal dissolution of a marriage)",
-     "grade": "",
-     "pos": "",
-     "example": "장모 퇴직금 보태서 산 6억 집, 18억 되자…이혼 소송 남편 \"'옛 공시가'로 나누자\"",
-     "chars": [
-      {
-       "c": "離",
-       "hun": "떠날",
-       "eum": "리",
-       "en": ""
-      },
-      {
-       "c": "婚",
-       "hun": "혼인할",
-       "eum": "혼",
-       "en": "marry"
-      }
-     ]
-    },
-    {
-     "ko": "규제",
-     "hanja": "規制",
-     "en": "regulation; restriction",
-     "grade": "",
-     "pos": "",
-     "example": "코스피, 美 데이터센터 규제 우려에 장 초반 1∼2%대 하락(종합)",
-     "chars": [
-      {
-       "c": "規",
-       "hun": "법",
-       "eum": "규",
-       "en": "rule"
-      },
-      {
-       "c": "制",
-       "hun": "절제할",
-       "eum": "제",
-       "en": "control; system"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-06",
    "topics": [
@@ -4901,6 +4723,96 @@
        "en": ""
       }
      ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "topics": [
+    "성과급",
+    "kf-21 보라매",
+    "뉴잉글랜드 대 콜럼버스 크루",
+    "대한민국의 전시작전권 전환",
+    "전시작전권 환수 국민대회",
+    "연말정산",
+    "봉평터널",
+    "별자리",
+    "드라마",
+    "마진 콜"
+   ],
+   "words": [
+    {
+     "ko": "잇따르다",
+     "hanja": "",
+     "en": "to follow",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "별세",
+     "hanja": "別世",
+     "en": "death; passing away",
+     "grade": "",
+     "pos": "",
+     "example": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+     "chars": [
+      {
+       "c": "別",
+       "hun": "다를",
+       "eum": "별",
+       "en": ""
+      },
+      {
+       "c": "世",
+       "hun": "인간",
+       "eum": "세",
+       "en": "world; generation"
+      }
+     ]
+    },
+    {
+     "ko": "승리",
+     "hanja": "勝利",
+     "en": "victory",
+     "grade": "",
+     "pos": "",
+     "example": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+     "chars": [
+      {
+       "c": "勝",
+       "hun": "이길",
+       "eum": "승",
+       "en": ""
+      },
+      {
+       "c": "利",
+       "hun": "이할",
+       "eum": "리",
+       "en": "benefit"
+      }
+     ]
+    },
+    {
+     "ko": "곳곳",
+     "hanja": "",
+     "en": "here and there, everywhere",
+     "grade": "",
+     "pos": "",
+     "example": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+     "chars": []
     }
    ],
    "stories": [],
