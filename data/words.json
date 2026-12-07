@@ -1,78 +1,6 @@
 {
- "generated": "2026-12-06T01:52:00Z",
+ "generated": "2026-12-07T02:01:07Z",
  "days": [
-  {
-   "date": "2026-11-06",
-   "topics": [
-    "삼성전자 주가",
-    "10% 가까이 급락한 삼성전자",
-    "폭락한 삼성전자 주가",
-    "토스",
-    "삼전주가",
-    "금값",
-    "장윤정",
-    "최원태",
-    "kospi",
-    "군함"
-   ],
-   "words": [
-    {
-     "ko": "협약",
-     "hanja": "協約",
-     "en": "convention; agreement; treaty",
-     "grade": "",
-     "pos": "",
-     "example": "충남 중소기업들, 베트남서 2천373만달러 수출 협약",
-     "chars": [
-      {
-       "c": "協",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "約",
-       "hun": "맺을",
-       "eum": "약",
-       "en": "promise; about"
-      }
-     ]
-    },
-    {
-     "ko": "이유",
-     "hanja": "理由",
-     "en": "reason; cause; weaning",
-     "grade": "",
-     "pos": "",
-     "example": "장윤정, 주당이어도 살 안 찌는 이유 \"저당 감바스+자체 월남쌈 소스 제조\"('장공장장윤정')",
-     "chars": [
-      {
-       "c": "理",
-       "hun": "다스릴",
-       "eum": "리",
-       "en": "reason, principle"
-      },
-      {
-       "c": "由",
-       "hun": "말미암을",
-       "eum": "유",
-       "en": "reason; from"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-07",
    "topics": [
@@ -4813,6 +4741,259 @@
      "pos": "",
      "example": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
      "chars": []
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "topics": [
+    "일본 엔",
+    "학교",
+    "피클",
+    "샘 올트먼",
+    "애널리스트",
+    "김시우",
+    "qwen4",
+    "오클라호마시티 대 la 레이커스",
+    "teams",
+    "최저임금"
+   ],
+   "words": [
+    {
+     "ko": "최저",
+     "hanja": "最低",
+     "en": "the lowest; the minimum",
+     "grade": "",
+     "pos": "",
+     "example": "100엔당 820원 환율, 19년 만에 최저 \"돈 쓰는 맛 나요\"",
+     "chars": [
+      {
+       "c": "最",
+       "hun": "가장",
+       "eum": "최",
+       "en": ""
+      },
+      {
+       "c": "低",
+       "hun": "낮을",
+       "eum": "저",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "학벌",
+     "hanja": "學閥",
+     "en": "an academic clique, school fraternity, educational background",
+     "grade": "",
+     "pos": "",
+     "example": "[속보] 한준호 \"학벌로 사람 평가하는 우리 사회 시선서 자유롭지 못했다\"",
+     "chars": [
+      {
+       "c": "學",
+       "hun": "배울",
+       "eum": "학",
+       "en": "learn"
+      },
+      {
+       "c": "閥",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "학력",
+     "hanja": "學歷",
+     "en": "academic background; scholarly ability",
+     "grade": "",
+     "pos": "",
+     "example": "학력 부풀리기 논란 한준호 \"국민께 실망 안겨드려 송구\"",
+     "chars": [
+      {
+       "c": "學",
+       "hun": "배울",
+       "eum": "학",
+       "en": "learn"
+      },
+      {
+       "c": "歷",
+       "hun": "지날",
+       "eum": "력",
+       "en": "pass through"
+      }
+     ]
+    },
+    {
+     "ko": "출근",
+     "hanja": "出勤",
+     "en": "going to work",
+     "grade": "",
+     "pos": "",
+     "example": "李대통령, 빗속 '靑 관저'에서 첫 출근…金여사가 배웅",
+     "chars": [
+      {
+       "c": "出",
+       "hun": "날",
+       "eum": "출",
+       "en": "go out"
+      },
+      {
+       "c": "勤",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "비서",
+     "hanja": "祕書",
+     "en": "secretary",
+     "grade": "",
+     "pos": "",
+     "example": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+     "chars": [
+      {
+       "c": "祕",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "書",
+       "hun": "글",
+       "eum": "서",
+       "en": "writing; book"
+      }
+     ]
+    },
+    {
+     "ko": "확산",
+     "hanja": "擴散",
+     "en": "spreading; dissemination; diffusion",
+     "grade": "",
+     "pos": "",
+     "example": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
+     "chars": [
+      {
+       "c": "擴",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "散",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "요구",
+     "hanja": "要求",
+     "en": "requirement, demand; A claim",
+     "grade": "",
+     "pos": "",
+     "example": "(세종=연합뉴스) 안채원 기자 = 앞으로 수입 물품의 매점매석 행위가 의심되면 관세청이 자료 제출을 요구하거나 현장 검사에 나설 수 있다.",
+     "chars": [
+      {
+       "c": "要",
+       "hun": "요긴할",
+       "eum": "요",
+       "en": "need, important"
+      },
+      {
+       "c": "求",
+       "hun": "구할",
+       "eum": "구",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "높이다",
+     "hanja": "",
+     "en": "To raise or elevate; To address respectfully",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "회복",
+     "hanja": "",
+     "en": "recovery or restoration; recuperation",
+     "grade": "",
+     "pos": "",
+     "example": "방글라데시서 엠폭스 환자 첫 발생…\"50세 남성 회복 중\"",
+     "chars": []
+    },
+    {
+     "ko": "업체",
+     "hanja": "業體",
+     "en": "a firm or company",
+     "grade": "",
+     "pos": "",
+     "example": "여수 식품가공업체 공장 불…한때 대응 1단계 발령(종합)",
+     "chars": [
+      {
+       "c": "業",
+       "hun": "업",
+       "eum": "업",
+       "en": "work, business"
+      },
+      {
+       "c": "體",
+       "hun": "몸",
+       "eum": "체",
+       "en": "body"
+      }
+     ]
+    },
+    {
+     "ko": "스토킹",
+     "hanja": "",
+     "en": "stocking",
+     "grade": "",
+     "pos": "",
+     "example": "■ 학교에 경찰출동 '비상벨' 설치…스토킹범도 적극 차단",
+     "chars": []
+    },
+    {
+     "ko": "지급",
+     "hanja": "支給",
+     "en": "payment",
+     "grade": "",
+     "pos": "",
+     "example": "강진군, 8일부터 공익직불금 8천여 농가에 221억 지급",
+     "chars": [
+      {
+       "c": "支",
+       "hun": "지탱할",
+       "eum": "지",
+       "en": ""
+      },
+      {
+       "c": "給",
+       "hun": "줄",
+       "eum": "급",
+       "en": "give"
+      }
+     ]
     }
    ],
    "stories": [],
