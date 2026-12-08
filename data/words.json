@@ -1,100 +1,6 @@
 {
- "generated": "2026-12-07T02:01:07Z",
+ "generated": "2026-12-08T06:52:34Z",
  "days": [
-  {
-   "date": "2026-11-07",
-   "topics": [
-    "문화일보",
-    "농구",
-    "아들",
-    "대한민국 농림축산식품부 장관",
-    "테슬라 사이버트럭",
-    "의약품",
-    "노동자",
-    "기초 연구",
-    "아프리카",
-    "박민지"
-   ],
-   "words": [
-    {
-     "ko": "한파",
-     "hanja": "寒波",
-     "en": "a cold wave",
-     "grade": "",
-     "pos": "",
-     "example": "충북 영동에 한파주의보 해제",
-     "chars": [
-      {
-       "c": "寒",
-       "hun": "찰",
-       "eum": "한",
-       "en": ""
-      },
-      {
-       "c": "波",
-       "hun": "물결",
-       "eum": "파",
-       "en": "wave"
-      }
-     ]
-    },
-    {
-     "ko": "참패",
-     "hanja": "慘敗",
-     "en": "crushing defeat, utter defeat",
-     "grade": "",
-     "pos": "",
-     "example": "선거참패 1호 희생양?…'얼음아가씨' 백악관 첫 女비서실장 퇴장(종합)",
-     "chars": [
-      {
-       "c": "慘",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "敗",
-       "hun": "질",
-       "eum": "패",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "최종",
-     "hanja": "最終",
-     "en": "the last, the final",
-     "grade": "",
-     "pos": "",
-     "example": "금메달 주역 8명에 허훈·안영준까지 합류! 마줄스호 월드컵 예선 최종 12인 발표... 카타르 원정 2연전 나선다 - 머니투데이",
-     "chars": [
-      {
-       "c": "最",
-       "hun": "가장",
-       "eum": "최",
-       "en": ""
-      },
-      {
-       "c": "終",
-       "hun": "마칠",
-       "eum": "종",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-08",
    "topics": [
@@ -4997,6 +4903,268 @@
     }
    ],
    "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "topics": [
+    "주가",
+    "판결",
+    "천무 다연장로켓",
+    "천무 미사일에 쏠린 외국군의 관심",
+    "kbs",
+    "소유진",
+    "농축 우라늄",
+    "대한민국 경찰청",
+    "뉴진스",
+    "나는 solo 16 기"
+   ],
+   "words": [
+    {
+     "ko": "판결",
+     "hanja": "判決",
+     "en": "A judgment, either of fact or of right and wrong; A formal legal judgment rendered by a court",
+     "grade": "",
+     "pos": "",
+     "example": "‘공기업 사업기여성과급’ 퇴직금 포함, 대법원 판결",
+     "chars": [
+      {
+       "c": "判",
+       "hun": "판단할",
+       "eum": "판",
+       "en": "judge"
+      },
+      {
+       "c": "決",
+       "hun": "결단할",
+       "eum": "결",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "상반기",
+     "hanja": "上半期",
+     "en": "the first half (of the) year",
+     "grade": "",
+     "pos": "",
+     "example": "뉴진스, 해린·혜인 2인 체제로 활동 재개…\"내년 상반기 새 앨범\"",
+     "chars": [
+      {
+       "c": "上",
+       "hun": "윗",
+       "eum": "상",
+       "en": "up, above"
+      },
+      {
+       "c": "半",
+       "hun": "반",
+       "eum": "반",
+       "en": "half"
+      },
+      {
+       "c": "期",
+       "hun": "기약할",
+       "eum": "기",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "깨다",
+     "hanja": "",
+     "en": "to regain consciousness; to wake up, to awake; to wear off, to clear",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "우라늄",
+     "hanja": "",
+     "en": "uranium",
+     "grade": "",
+     "pos": "",
+     "example": "Centrus, 2026년 매출 전망 10% 상향…우라늄 농축 확대 가속",
+     "chars": []
+    },
+    {
+     "ko": "면허",
+     "hanja": "免許",
+     "en": "licence; permit",
+     "grade": "",
+     "pos": "",
+     "example": "美 인디애나주서도 '한국 운전면허' 인정…기능시험 면제",
+     "chars": [
+      {
+       "c": "免",
+       "hun": "면할",
+       "eum": "면",
+       "en": "avoid, exempt"
+      },
+      {
+       "c": "許",
+       "hun": "허락할",
+       "eum": "허",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "연기",
+     "hanja": "演技",
+     "en": "acting; smoke",
+     "grade": "",
+     "pos": "",
+     "example": "뉴진스, 멤버들 활동 재개 시동…어도어와 음악·연기 등 새 도전(종합)",
+     "chars": [
+      {
+       "c": "演",
+       "hun": "펼",
+       "eum": "연",
+       "en": "perform; expand"
+      },
+      {
+       "c": "技",
+       "hun": "재주",
+       "eum": "기",
+       "en": "skill"
+      }
+     ]
+    },
+    {
+     "ko": "법안",
+     "hanja": "法案",
+     "en": "bill, a draft of a law",
+     "grade": "",
+     "pos": "",
+     "example": "국토소위 상정 '행정수도특별법안·행복도시법개정안' 심사 보류",
+     "chars": [
+      {
+       "c": "法",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "案",
+       "hun": "책상",
+       "eum": "안",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "적용",
+     "hanja": "適用",
+     "en": "application",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": [
+      {
+       "c": "適",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "用",
+       "hun": "쓸",
+       "eum": "용",
+       "en": "use"
+      }
+     ]
+    },
+    {
+     "ko": "커지다",
+     "hanja": "",
+     "en": "To become large or larger; to expand",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "매장",
+     "hanja": "賣場",
+     "en": "shop; store; burial",
+     "grade": "",
+     "pos": "",
+     "example": "커피빈, ‘커피서울’로 새 도약…‘매장 직영’ ‘기존 혜택’은 그대로",
+     "chars": [
+      {
+       "c": "賣",
+       "hun": "팔",
+       "eum": "매",
+       "en": "sell"
+      },
+      {
+       "c": "場",
+       "hun": "마당",
+       "eum": "장",
+       "en": "yard, place"
+      }
+     ]
+    },
+    {
+     "ko": "위험",
+     "hanja": "危險",
+     "en": "danger",
+     "grade": "",
+     "pos": "",
+     "example": "보험사 경영공시 대폭 강화…금리위험, 주가민감도 공시해야",
+     "chars": [
+      {
+       "c": "危",
+       "hun": "위태할",
+       "eum": "위",
+       "en": ""
+      },
+      {
+       "c": "險",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "한준호 (정치인)",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "한준호(韓俊鎬, 1974년 2월 20일~)는 대한민국의 아나운서 출신 정치인으로, 더불어민주당 소속 제21·22대 국회의원(경기 고양시 을)이다.",
+       ""
+      ],
+      [
+       "문화방송(MBC) 아나운서와 문재인 정부 청와대 국민소통수석비서관실 행정관을 거쳐 2020년 국회에 들어왔으며, 더불어민주당 원내대변인·홍보위원장·최고위원 등을 지냈다.",
+       ""
+      ],
+      [
+       "제20대 대통령 선거에서 이재명 후보의 수행실장을 맡았고, 언론에서는 친이재명계(친명계) 정치인으로 분류된다.",
+       ""
+      ]
+     ],
+     "vocab": [],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": []
+    }
+   ],
    "subjects": {
     "math": [],
     "science": [],
