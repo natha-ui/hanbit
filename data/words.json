@@ -1,166 +1,6 @@
 {
- "generated": "2026-12-09T04:59:32Z",
+ "generated": "2026-12-10T08:59:15Z",
  "days": [
-  {
-   "date": "2026-11-09",
-   "topics": [
-    "노동법",
-    "기영식",
-    "황유민",
-    "수능날",
-    "할증",
-    "의약품",
-    "t1",
-    "lck",
-    "이준호",
-    "젠슨 황"
-   ],
-   "words": [
-    {
-     "ko": "할증",
-     "hanja": "割增",
-     "en": "extra charge, extra fare",
-     "grade": "",
-     "pos": "",
-     "example": "택시 ‘요일별 할증제’ 추진… 불금·주말엔 더 비싸지나",
-     "chars": [
-      {
-       "c": "割",
-       "hun": "벨",
-       "eum": "할",
-       "en": ""
-      },
-      {
-       "c": "增",
-       "hun": "더할",
-       "eum": "증",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "선정",
-     "hanja": "選定",
-     "en": "selection",
-     "grade": "",
-     "pos": "",
-     "example": "희귀질환 신약 5종, 건보 신속 등재 시범사업 대상 선정",
-     "chars": [
-      {
-       "c": "選",
-       "hun": "가릴",
-       "eum": "선",
-       "en": ""
-      },
-      {
-       "c": "定",
-       "hun": "정할",
-       "eum": "정",
-       "en": "decide, fix"
-      }
-     ]
-    },
-    {
-     "ko": "유민",
-     "hanja": "流民",
-     "en": "refugees; displaced people",
-     "grade": "",
-     "pos": "",
-     "example": "황유민·김효주 LPGA 토토 저팬 공동 6위…우승은 사쿠마",
-     "chars": [
-      {
-       "c": "流",
-       "hun": "흐를",
-       "eum": "류",
-       "en": "flow"
-      },
-      {
-       "c": "民",
-       "hun": "백성",
-       "eum": "민",
-       "en": "the people"
-      }
-     ]
-    },
-    {
-     "ko": "요일",
-     "hanja": "曜日",
-     "en": "day of the week",
-     "grade": "",
-     "pos": "",
-     "example": "택시 ‘요일별 할증제’ 추진… 불금·주말엔 더 비싸지나",
-     "chars": [
-      {
-       "c": "曜",
-       "hun": "빛날",
-       "eum": "요",
-       "en": "shine (used in weekdays)"
-      },
-      {
-       "c": "日",
-       "hun": "날",
-       "eum": "일",
-       "en": "day; sun"
-      }
-     ]
-    },
-    {
-     "ko": "공동",
-     "hanja": "共同",
-     "en": "commonality, sharedness (of assets or actions)",
-     "grade": "",
-     "pos": "",
-     "example": "황유민·김효주 LPGA 토토 저팬 공동 6위…우승은 사쿠마",
-     "chars": [
-      {
-       "c": "共",
-       "hun": "함께",
-       "eum": "공",
-       "en": ""
-      },
-      {
-       "c": "同",
-       "hun": "한가지",
-       "eum": "동",
-       "en": "same"
-      }
-     ]
-    },
-    {
-     "ko": "질환",
-     "hanja": "疾患",
-     "en": "disease, illness, sickness, disorder",
-     "grade": "",
-     "pos": "",
-     "example": "희귀질환 신약 5종, 건보 신속 등재 시범사업 대상 선정",
-     "chars": [
-      {
-       "c": "疾",
-       "hun": "병",
-       "eum": "질",
-       "en": "disease"
-      },
-      {
-       "c": "患",
-       "hun": "근심",
-       "eum": "환",
-       "en": "illness; worry"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-10",
    "topics": [
@@ -5282,6 +5122,212 @@
      "chars": []
     }
    ],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "topics": [
+    "스타 벅스 노동조합",
+    "10억",
+    "김민석",
+    "더불어민주당 의원총회",
+    "잠수함",
+    "서울윈터페스티벌",
+    "롯데온",
+    "용혜인",
+    "방사선사",
+    "이경원"
+   ],
+   "words": [
+    {
+     "ko": "부문",
+     "hanja": "部門",
+     "en": "a category or classification; a field of study or endeavor",
+     "grade": "",
+     "pos": "",
+     "example": "제23회 대원상 출가부문 대상에 달라이 라마",
+     "chars": [
+      {
+       "c": "部",
+       "hun": "떼",
+       "eum": "부",
+       "en": "part, section"
+      },
+      {
+       "c": "門",
+       "hun": "문",
+       "eum": "문",
+       "en": "gate, door"
+      }
+     ]
+    },
+    {
+     "ko": "잠수함",
+     "hanja": "潛水艦",
+     "en": "submarine",
+     "grade": "",
+     "pos": "",
+     "example": "필리핀 해군 첫 잠수함 도입 3파전…한화오션·네이벌 그룹·나반티아 경쟁",
+     "chars": [
+      {
+       "c": "潛",
+       "hun": "무자맥질할",
+       "eum": "잠",
+       "en": ""
+      },
+      {
+       "c": "水",
+       "hun": "물",
+       "eum": "수",
+       "en": "water"
+      },
+      {
+       "c": "艦",
+       "hun": "싸움 배",
+       "eum": "함",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "배드민턴",
+     "hanja": "",
+     "en": "badminton",
+     "grade": "",
+     "pos": "",
+     "example": "배드민턴 여자복식 이경원 코치, 10여년 대표팀 동행에 마침표",
+     "chars": []
+    },
+    {
+     "ko": "농성",
+     "hanja": "籠城",
+     "en": "sit-in, sit-down; defending a fort",
+     "grade": "",
+     "pos": "",
+     "example": "'의장실 앞 저지 농성' 국힘 의원 9명 부상…구급차로 병원행",
+     "chars": [
+      {
+       "c": "籠",
+       "hun": "대 바구니",
+       "eum": "롱",
+       "en": ""
+      },
+      {
+       "c": "城",
+       "hun": "재",
+       "eum": "성",
+       "en": "castle, city wall"
+      }
+     ]
+    },
+    {
+     "ko": "포함",
+     "hanja": "包含",
+     "en": "inclusion; gunboat",
+     "grade": "",
+     "pos": "",
+     "example": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+     "chars": [
+      {
+       "c": "包",
+       "hun": "쌀",
+       "eum": "포",
+       "en": ""
+      },
+      {
+       "c": "含",
+       "hun": "머금을",
+       "eum": "함",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "입법",
+     "hanja": "立法",
+     "en": "legislation; lawmaking",
+     "grade": "",
+     "pos": "",
+     "example": "용혜인 의원, 재생에너지 이익공유제 제도 개선·입법 추진",
+     "chars": [
+      {
+       "c": "立",
+       "hun": "설",
+       "eum": "립",
+       "en": "stand"
+      },
+      {
+       "c": "法",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "벌이다",
+     "hanja": "",
+     "en": "to start, to begin; to stage, to throw, to give",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "응시",
+     "hanja": "應試",
+     "en": "applying for an examination; stare",
+     "grade": "",
+     "pos": "",
+     "example": "(서울=연합뉴스) 김예나 기자 = 붉은빛이 감도는 갈색 피부 위로 눈매가 또렷하다. 정면을 차분히 응시하는 이는 여성일까, 남성일까.",
+     "chars": [
+      {
+       "c": "應",
+       "hun": "응할",
+       "eum": "응",
+       "en": "respond"
+      },
+      {
+       "c": "試",
+       "hun": "시험",
+       "eum": "시",
+       "en": "try, test"
+      }
+     ]
+    },
+    {
+     "ko": "지정",
+     "hanja": "指定",
+     "en": "designation, appointment; most sincere feelings, extremely genuine emotions",
+     "grade": "",
+     "pos": "",
+     "example": "대구 의료특구 재지정…내년 외국인 환자 3만명 유치 목표",
+     "chars": [
+      {
+       "c": "指",
+       "hun": "손가락",
+       "eum": "지",
+       "en": ""
+      },
+      {
+       "c": "定",
+       "hun": "정할",
+       "eum": "정",
+       "en": "decide, fix"
+      }
+     ]
+    }
+   ],
+   "stories": [],
    "subjects": {
     "math": [],
     "science": [],
