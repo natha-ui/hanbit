@@ -1,245 +1,6 @@
 {
- "generated": "2026-12-10T08:59:15Z",
+ "generated": "2026-12-11T10:33:07Z",
  "days": [
-  {
-   "date": "2026-11-10",
-   "topics": [
-    "박진만",
-    "3 기 신도시 남양주 왕숙 지구",
-    "중대범죄 수사청",
-    "인구",
-    "홍성군 인구 10만 2000 명 돌파",
-    "병무청",
-    "병무청, 복무기관 담당자 전문성 강화",
-    "청약홈",
-    "대구백화점 본점",
-    "삼성증권"
-   ],
-   "words": [
-    {
-     "ko": "돌파",
-     "hanja": "突破",
-     "en": "breaking through; breakthrough; passing; surpassing",
-     "grade": "",
-     "pos": "",
-     "example": "홍성군 인구 10만 2천 명 돌파…\"전입·정착 지원 강화\"",
-     "chars": [
-      {
-       "c": "突",
-       "hun": "갑자기",
-       "eum": "돌",
-       "en": ""
-      },
-      {
-       "c": "破",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "참석",
-     "hanja": "參席",
-     "en": "attendance",
-     "grade": "",
-     "pos": "",
-     "example": "'억지 참석할 필요없다'해도…김지용 중수청장 4주째 국무회의 배석",
-     "chars": [
-      {
-       "c": "參",
-       "hun": "참여할",
-       "eum": "참",
-       "en": ""
-      },
-      {
-       "c": "席",
-       "hun": "자리",
-       "eum": "석",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "모델",
-     "hanja": "",
-     "en": "model (example); model (person)",
-     "grade": "",
-     "pos": "",
-     "example": "앤스로픽, AI 에이전트 1000개 지휘하는 신모델 공개",
-     "chars": []
-    },
-    {
-     "ko": "특별",
-     "hanja": "特別",
-     "en": "The state or quality of being special",
-     "grade": "",
-     "pos": "",
-     "example": "민주화운동기념관 특별기획전 '공존모색: 노동이 민주에게'",
-     "chars": [
-      {
-       "c": "特",
-       "hun": "특별할",
-       "eum": "특",
-       "en": ""
-      },
-      {
-       "c": "別",
-       "hun": "다를",
-       "eum": "별",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "넘기다",
-     "hanja": "",
-     "en": "to make something pass over; to turn over; to pass over; to hand over; to give",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    },
-    {
-     "ko": "환경",
-     "hanja": "環境",
-     "en": "environment, as a general concept; the natural environment",
-     "grade": "",
-     "pos": "",
-     "example": "교육감협의회 \"노후학교 안전·환경개선에 5년간 38조9천억 필요\"",
-     "chars": [
-      {
-       "c": "環",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "境",
-       "hun": "지경",
-       "eum": "경",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "부부",
-     "hanja": "夫婦",
-     "en": "couple, husband and wife; marital",
-     "grade": "",
-     "pos": "",
-     "example": "교리로 신도 지배해 성폭력 혐의…시흥 목사 부부 영장 신청",
-     "chars": [
-      {
-       "c": "夫",
-       "hun": "지아비",
-       "eum": "부",
-       "en": "husband; man"
-      },
-      {
-       "c": "婦",
-       "hun": "아내",
-       "eum": "부",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "의무",
-     "hanja": "義務",
-     "en": "duty, obligation",
-     "grade": "",
-     "pos": "",
-     "example": "LH·한신공영, '왕숙 한신더휴센텀' 11월 공급…환매 의무 없는 일반분양 확정",
-     "chars": [
-      {
-       "c": "義",
-       "hun": "옳을",
-       "eum": "의",
-       "en": "righteousness"
-      },
-      {
-       "c": "務",
-       "hun": "힘쓸",
-       "eum": "무",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "하반기",
-     "hanja": "下半期",
-     "en": "the second half (of the) year",
-     "grade": "",
-     "pos": "",
-     "example": "전북병무청, 2026년 하반기 사회복무요원 복무기관담당자 교육",
-     "chars": [
-      {
-       "c": "下",
-       "hun": "아래",
-       "eum": "하",
-       "en": "down, below"
-      },
-      {
-       "c": "半",
-       "hun": "반",
-       "eum": "반",
-       "en": "half"
-      },
-      {
-       "c": "期",
-       "hun": "기약할",
-       "eum": "기",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [
-    {
-     "title": "박진만",
-     "en": "",
-     "lvl": 4,
-     "lines": [
-      [
-       "박진만(朴鎭萬, 1976년 11월 30일 ~ )은 전 KBO 리그 SK 와이번스의 내야수이자, 현 KBO 리그 삼성 라이온즈의 감독이다.",
-       ""
-      ],
-      [
-       "인천고를 졸업하고 현대 유니콘스에 입단, 데뷔 때부터 팀의 주전 유격수로 활약했다.",
-       ""
-      ],
-      [
-       "현대 유니콘스에서 팀을 4차례 한국시리즈 우승으로 이끌었다.",
-       ""
-      ],
-      [
-       "2010년 시즌 후 SK 와이번스로 이적해 5년 동안 활동했다.",
-       ""
-      ],
-      [
-       "유격수 부문 골든 글러브를 5회 수상했다.",
-       ""
-      ]
-     ],
-     "vocab": [],
-     "quiz": [],
-     "source": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EB%A7%8C",
-     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
-     "chars": []
-    }
-   ],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-11",
    "topics": [
@@ -5328,6 +5089,239 @@
     }
    ],
    "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "topics": [
+    "박상원",
+    "경찰청",
+    "제임스 네일",
+    "경기남부경찰청",
+    "약수역",
+    "왕즈이",
+    "제레미 비슬리",
+    "000660",
+    "서울경찰청",
+    "김형연"
+   ],
+   "words": [
+    {
+     "ko": "후원",
+     "hanja": "後援",
+     "en": "support",
+     "grade": "",
+     "pos": "",
+     "example": "박상원, 우간다 초등학교 건립 지원…기업인들과 5억원 후원",
+     "chars": [
+      {
+       "c": "後",
+       "hun": "뒤",
+       "eum": "후",
+       "en": "back; after"
+      },
+      {
+       "c": "援",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "존경",
+     "hanja": "尊敬",
+     "en": "admiration, respect",
+     "grade": "",
+     "pos": "",
+     "example": "김현진 이음산부인과의원 대표원장, ‘2026 대한민국 존경받는 의료대상’ 여성 성형 부문 대상 수상",
+     "chars": [
+      {
+       "c": "尊",
+       "hun": "높을",
+       "eum": "존",
+       "en": ""
+      },
+      {
+       "c": "敬",
+       "hun": "공경할",
+       "eum": "경",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "승용차",
+     "hanja": "乘用車",
+     "en": "a (passenger) car, sedan",
+     "grade": "",
+     "pos": "",
+     "example": "약수역 사거리서 인도 덮친 승용차…보행자 2명 숨져 [현장영상]",
+     "chars": [
+      {
+       "c": "乘",
+       "hun": "탈",
+       "eum": "승",
+       "en": "ride; multiply"
+      },
+      {
+       "c": "用",
+       "hun": "쓸",
+       "eum": "용",
+       "en": "use"
+      },
+      {
+       "c": "車",
+       "hun": "수레",
+       "eum": "차",
+       "en": "vehicle, cart"
+      }
+     ]
+    },
+    {
+     "ko": "유감",
+     "hanja": "遺憾",
+     "en": "regret",
+     "grade": "",
+     "pos": "",
+     "example": "전국법관대표 임시회의 21일 소집…'조희대 탄핵' 유감 표명할듯",
+     "chars": [
+      {
+       "c": "遺",
+       "hun": "남길",
+       "eum": "유",
+       "en": "leave behind"
+      },
+      {
+       "c": "憾",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "토론",
+     "hanja": "討論",
+     "en": "debate, controversy",
+     "grade": "",
+     "pos": "",
+     "example": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
+     "chars": [
+      {
+       "c": "討",
+       "hun": "칠",
+       "eum": "토",
+       "en": ""
+      },
+      {
+       "c": "論",
+       "hun": "논할",
+       "eum": "론",
+       "en": "discuss"
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "경기도남부경찰청",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "경기도남부경찰청(京畿道南部警察廳, Gyeonggi Nambu Provincial Police Agency)은 경기남부(한강과 북한강 이남 지역)의 치안 업무를 수행하는 기관이다.",
+       ""
+      ],
+      [
+       "청장으로는 치안정감이 임명된다.",
+       ""
+      ],
+      [
+       "청사는 경기도 수원시 장안구 창룡대로 223 에 있다.",
+       ""
+      ]
+     ],
+     "vocab": [
+      [
+       "남부",
+       "南部",
+       "the south"
+      ],
+      [
+       "이남",
+       "以南",
+       "the south of something"
+      ],
+      [
+       "지역",
+       "地域",
+       "area, district, particular geographic region"
+      ],
+      [
+       "치안",
+       "治安",
+       "public security, public safety, public peace"
+      ]
+     ],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EA%B8%B0%EB%8F%84%EB%82%A8%EB%B6%80%EA%B2%BD%EC%B0%B0%EC%B2%AD",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": [
+      {
+       "c": "南",
+       "hun": "남녘",
+       "eum": "남",
+       "en": "south"
+      },
+      {
+       "c": "部",
+       "hun": "떼",
+       "eum": "부",
+       "en": "part, section"
+      },
+      {
+       "c": "以",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "地",
+       "hun": "땅",
+       "eum": "지",
+       "en": "earth, land"
+      },
+      {
+       "c": "域",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "治",
+       "hun": "다스릴",
+       "eum": "치",
+       "en": "govern; cure"
+      },
+      {
+       "c": "安",
+       "hun": "편안",
+       "eum": "안",
+       "en": "peaceful, safe"
+      }
+     ]
+    }
+   ],
    "subjects": {
     "math": [],
     "science": [],
