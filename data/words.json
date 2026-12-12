@@ -1,109 +1,6 @@
 {
- "generated": "2026-12-11T10:33:07Z",
+ "generated": "2026-12-12T10:42:46Z",
  "days": [
-  {
-   "date": "2026-11-11",
-   "topics": [
-    "빼난지원금",
-    "대구교도소",
-    "ssg 랜더스",
-    "이효정",
-    "광주시",
-    "훈련",
-    "불",
-    "노이 바이 국제 공항",
-    "신안산선",
-    "수능날"
-   ],
-   "words": [
-    {
-     "ko": "연장",
-     "hanja": "",
-     "en": "tool, instrument",
-     "grade": "",
-     "pos": "",
-     "example": "평택 안중~여의도 70분 시대 열리나…신안산선 연장 타당성 검증한다",
-     "chars": []
-    },
-    {
-     "ko": "점검",
-     "hanja": "點檢",
-     "en": "check, inspection",
-     "grade": "",
-     "pos": "",
-     "example": "코레일, 수능 앞두고 수도권 철도 전력설비 점검",
-     "chars": [
-      {
-       "c": "點",
-       "hun": "점",
-       "eum": "점",
-       "en": "dot, point"
-      },
-      {
-       "c": "檢",
-       "hun": "검사할",
-       "eum": "검",
-       "en": "inspect"
-      }
-     ]
-    },
-    {
-     "ko": "진상",
-     "hanja": "眞相",
-     "en": "the real facts, the true facts; an object of poor quality",
-     "grade": "",
-     "pos": "",
-     "example": "특검, 경기도·광주시 선관위 강제수사…임태희 전 교육감, 진상규명 촉구",
-     "chars": [
-      {
-       "c": "眞",
-       "hun": "참",
-       "eum": "진",
-       "en": "true"
-      },
-      {
-       "c": "相",
-       "hun": "서로",
-       "eum": "상",
-       "en": "mutual"
-      }
-     ]
-    },
-    {
-     "ko": "신청",
-     "hanja": "申請",
-     "en": "application",
-     "grade": "",
-     "pos": "",
-     "example": "\"빼빼로 못 받았다면 신청하세요\"…어른들은 모르는 '빼난지원금' - 머니투데이",
-     "chars": [
-      {
-       "c": "申",
-       "hun": "펼칠",
-       "eum": "신",
-       "en": ""
-      },
-      {
-       "c": "請",
-       "hun": "청할",
-       "eum": "청",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-12",
    "topics": [
@@ -5320,6 +5217,192 @@
        "en": "peaceful, safe"
       }
      ]
+    }
+   ],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "topics": [
+    "도경완",
+    "박현호",
+    "풀무원",
+    "프랑스",
+    "이지호",
+    "인벤",
+    "광주",
+    "넥슨",
+    "재정",
+    "12월12일 알림"
+   ],
+   "words": [
+    {
+     "ko": "농구",
+     "hanja": "籠球",
+     "en": "basketball",
+     "grade": "",
+     "pos": "",
+     "example": "프로농구 정관장, 유소년 연고지명 선수 임주완·나현준 선발",
+     "chars": [
+      {
+       "c": "籠",
+       "hun": "대 바구니",
+       "eum": "롱",
+       "en": ""
+      },
+      {
+       "c": "球",
+       "hun": "공",
+       "eum": "구",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "현관",
+     "hanja": "玄關",
+     "en": "front door; porch; vestibule",
+     "grade": "",
+     "pos": "",
+     "example": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "chars": [
+      {
+       "c": "玄",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "關",
+       "hun": "빗장",
+       "eum": "관",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "태어나다",
+     "hanja": "",
+     "en": "to be born",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "시국",
+     "hanja": "時局",
+     "en": "the current political situation; city state",
+     "grade": "",
+     "pos": "",
+     "example": "與, '曺탄핵 반대' 시국선언에 \"삼권분립 실현 위한 견제\" 반박",
+     "chars": [
+      {
+       "c": "時",
+       "hun": "때",
+       "eum": "시",
+       "en": "time"
+      },
+      {
+       "c": "局",
+       "hun": "판",
+       "eum": "국",
+       "en": "office, bureau"
+      }
+     ]
+    },
+    {
+     "ko": "보도",
+     "hanja": "報道",
+     "en": "news coverage; journalistic report; reporting; sidewalk, pavement",
+     "grade": "",
+     "pos": "",
+     "example": "[부고] 김건엽(안동MBC 보도부 국장)씨 모친상",
+     "chars": [
+      {
+       "c": "報",
+       "hun": "알릴",
+       "eum": "보",
+       "en": ""
+      },
+      {
+       "c": "道",
+       "hun": "길",
+       "eum": "도",
+       "en": "road, way"
+      }
+     ]
+    },
+    {
+     "ko": "운전자",
+     "hanja": "運轉者",
+     "en": "driver (of a vehicle)",
+     "grade": "",
+     "pos": "",
+     "example": "경찰, ‘3명 사상’ 약수역 운전자 구속영장 신청",
+     "chars": [
+      {
+       "c": "運",
+       "hun": "옮길",
+       "eum": "운",
+       "en": "move, carry; luck"
+      },
+      {
+       "c": "轉",
+       "hun": "구를",
+       "eum": "전",
+       "en": "roll, turn"
+      },
+      {
+       "c": "者",
+       "hun": "놈",
+       "eum": "자",
+       "en": "person (who does)"
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "문화방송",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "주식회사 문화방송(株式會社 文化放送, 영어: Munhwa Broadcasting Corporation, 약칭 MBC)은 서울특별시에 본사를 둔 대한민국의 지상파 방송사이다.",
+       ""
+      ],
+      [
+       "1961년 12월 2일 서울에서 라디오 방송을 시작했고, 1969년 8월 8일 텔레비전 방송을 개시하였다.",
+       ""
+      ],
+      [
+       "텔레비전 채널 MBC TV와 라디오 채널 표준FM·FM4U를 운영하며, 전국 16개 지역 계열사와 함께 방송망을 구성한다.",
+       ""
+      ],
+      [
+       "자회사 MBC 플러스와 아이엠비씨를 통해 유료 방송 채널과 인터넷 사업도 한다.",
+       ""
+      ],
+      [
+       "본사는 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.",
+       ""
+      ]
+     ],
+     "vocab": [],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": []
     }
    ],
    "subjects": {
