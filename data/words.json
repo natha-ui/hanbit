@@ -1,128 +1,6 @@
 {
- "generated": "2026-12-13T08:51:59Z",
+ "generated": "2026-12-14T09:06:41Z",
  "days": [
-  {
-   "date": "2026-11-13",
-   "topics": [
-    "메르세데스-벤츠",
-    "gemini 4 hydrogen",
-    "m365",
-    "양승조",
-    "김영훈",
-    "헤그세스",
-    "맨체스터 유나이티드 fc",
-    "맨유 새 감독에 포체티노 유력",
-    "두산에너빌리티",
-    "정명훈"
-   ],
-   "words": [
-    {
-     "ko": "경영자",
-     "hanja": "經營者",
-     "en": "manager",
-     "grade": "",
-     "pos": "",
-     "example": "(서울=연합뉴스) 김유향 기자 = 젠슨 황 엔비디아 최고경영자(CEO)의 사임에도 코스피는 13일 장 초반 2% 넘게 오르고 있다.",
-     "chars": [
-      {
-       "c": "經",
-       "hun": "지날",
-       "eum": "경",
-       "en": "pass; manage"
-      },
-      {
-       "c": "營",
-       "hun": "경영할",
-       "eum": "영",
-       "en": "manage"
-      },
-      {
-       "c": "者",
-       "hun": "놈",
-       "eum": "자",
-       "en": "person (who does)"
-      }
-     ]
-    },
-    {
-     "ko": "지사",
-     "hanja": "知事",
-     "en": "governor; () One of the types of Han characters, containing those characters such as  above and  below that indicate an ",
-     "grade": "",
-     "pos": "",
-     "example": "한국수자원공사 신임 사장에 양승조 전 충남지사",
-     "chars": [
-      {
-       "c": "知",
-       "hun": "알",
-       "eum": "지",
-       "en": "know"
-      },
-      {
-       "c": "事",
-       "hun": "일",
-       "eum": "사",
-       "en": "matter, affair"
-      }
-     ]
-    },
-    {
-     "ko": "훈장",
-     "hanja": "勳章",
-     "en": "order; medal; decoration; the teacher of a traditional village school",
-     "grade": "",
-     "pos": "",
-     "example": "헤그세스, 자기 꾸짖은 병사에 훈장 수여… \"잘했다, 상병\"",
-     "chars": [
-      {
-       "c": "勳",
-       "hun": "공",
-       "eum": "훈",
-       "en": ""
-      },
-      {
-       "c": "章",
-       "hun": "글",
-       "eum": "장",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "체포",
-     "hanja": "逮捕",
-     "en": "arrest, apprehension",
-     "grade": "",
-     "pos": "",
-     "example": "말다툼하다 남편에게 흉기 휘두른 40대 현행범 체포",
-     "chars": [
-      {
-       "c": "逮",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "捕",
-       "hun": "잡을",
-       "eum": "포",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-14",
    "topics": [
@@ -5247,6 +5125,195 @@
      "vocab": [],
      "quiz": [],
      "source": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": []
+    }
+   ],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "topics": [
+    "mbc 가요대제전",
+    "녹십자",
+    "우지원",
+    "서울특별시",
+    "연도별 시유지 현황 [2025년]",
+    "바이올린",
+    "김어준",
+    "성심당",
+    "[동정] 계룡시장",
+    "배치표"
+   ],
+   "words": [
+    {
+     "ko": "임명",
+     "hanja": "任命",
+     "en": "appointment, assignment, installation, induction, or instatement of a person to an office or position",
+     "grade": "",
+     "pos": "",
+     "example": "여야 '한준호 임명'에 충돌…홍익표 청문회 3시간 질의끝 파행(종합)",
+     "chars": [
+      {
+       "c": "任",
+       "hun": "맡길",
+       "eum": "임",
+       "en": ""
+      },
+      {
+       "c": "命",
+       "hun": "목숨",
+       "eum": "명",
+       "en": "life; order"
+      }
+     ]
+    },
+    {
+     "ko": "바이올린",
+     "hanja": "",
+     "en": "violin",
+     "grade": "",
+     "pos": "",
+     "example": "바이올린·피아노 선율이 전하는 겨울 서정",
+     "chars": []
+    },
+    {
+     "ko": "무명",
+     "hanja": "無名",
+     "en": "unknown (obscure); cotton",
+     "grade": "",
+     "pos": "",
+     "example": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
+     "chars": [
+      {
+       "c": "無",
+       "hun": "없을",
+       "eum": "무",
+       "en": "none"
+      },
+      {
+       "c": "名",
+       "hun": "이름",
+       "eum": "명",
+       "en": "name; famous"
+      }
+     ]
+    },
+    {
+     "ko": "합격",
+     "hanja": "合格",
+     "en": "pass, passing, success in taking an exam",
+     "grade": "",
+     "pos": "",
+     "example": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+     "chars": [
+      {
+       "c": "合",
+       "hun": "합할",
+       "eum": "합",
+       "en": "combine"
+      },
+      {
+       "c": "格",
+       "hun": "격식",
+       "eum": "격",
+       "en": "standard, rule"
+      }
+     ]
+    },
+    {
+     "ko": "확보",
+     "hanja": "確保",
+     "en": "guarantee",
+     "grade": "",
+     "pos": "",
+     "example": "춘천시 '그냥드림' 평가 S등급…특별교부세 확보·서비스 확대",
+     "chars": [
+      {
+       "c": "確",
+       "hun": "굳을",
+       "eum": "확",
+       "en": "certain"
+      },
+      {
+       "c": "保",
+       "hun": "지킬",
+       "eum": "보",
+       "en": "protect"
+      }
+     ]
+    },
+    {
+     "ko": "전문",
+     "hanja": "",
+     "en": "expertise; speciality; one's field of specialization; full text; entire text",
+     "grade": "",
+     "pos": "",
+     "example": "엠아이커피 \"기내 드립백 전문 피글릿커피 연내 흡수 합병\"",
+     "chars": []
+    },
+    {
+     "ko": "소식",
+     "hanja": "消息",
+     "en": "news; help digestion",
+     "grade": "",
+     "pos": "",
+     "example": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
+     "chars": [
+      {
+       "c": "消",
+       "hun": "사라질",
+       "eum": "소",
+       "en": "vanish; consume"
+      },
+      {
+       "c": "息",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "문화방송",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "주식회사 문화방송(株式會社 文化放送, 영어: Munhwa Broadcasting Corporation, 약칭 MBC)은 서울특별시에 본사를 둔 대한민국의 지상파 방송사이다.",
+       ""
+      ],
+      [
+       "1961년 12월 2일 서울에서 라디오 방송을 시작했고, 1969년 8월 8일 텔레비전 방송을 개시하였다.",
+       ""
+      ],
+      [
+       "텔레비전 채널 MBC TV와 라디오 채널 표준FM·FM4U를 운영하며, 전국 16개 지역 계열사와 함께 방송망을 구성한다.",
+       ""
+      ],
+      [
+       "자회사 MBC 플러스와 아이엠비씨를 통해 유료 방송 채널과 인터넷 사업도 한다.",
+       ""
+      ],
+      [
+       "본사는 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.",
+       ""
+      ]
+     ],
+     "vocab": [],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
      "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
      "chars": []
     }
