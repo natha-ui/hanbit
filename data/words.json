@@ -1,269 +1,6 @@
 {
- "generated": "2026-12-14T09:06:41Z",
+ "generated": "2026-12-15T15:04:39Z",
  "days": [
-  {
-   "date": "2026-11-14",
-   "topics": [
-    "보험계약",
-    "매일경제신문",
-    "단풍",
-    "lg 트윈스",
-    "리그 오브 레전드",
-    "윤아",
-    "방탄소년단",
-    "한국교원단체총연합회",
-    "[오늘을 생각한다] 이게 법이냐?",
-    "대한민국의 특별검사제도"
-   ],
-   "words": [
-    {
-     "ko": "보험",
-     "hanja": "保險",
-     "en": "insurance",
-     "grade": "",
-     "pos": "",
-     "example": "‘대체 누구야? 개인이 보장금액 4270억원짜리 생명보험 가입’…기네스 오른 세계 최고액 생명보험[아하 홍콩]",
-     "chars": [
-      {
-       "c": "保",
-       "hun": "지킬",
-       "eum": "보",
-       "en": "protect"
-      },
-      {
-       "c": "險",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "회담",
-     "hanja": "會談",
-     "en": "conference, talks",
-     "grade": "",
-     "pos": "",
-     "example": "APEC 닷새 앞 방중 조현 “북미회담 가능성 있다”",
-     "chars": [
-      {
-       "c": "會",
-       "hun": "모일",
-       "eum": "회",
-       "en": "meet, gather"
-      },
-      {
-       "c": "談",
-       "hun": "말씀",
-       "eum": "담",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "단풍",
-     "hanja": "丹楓",
-     "en": "autumn leaves, autumn foliage; the suit of maple in hwatu playing cards, representing the month of October",
-     "grade": "",
-     "pos": "",
-     "example": "달랏의 가을 단풍은 관광객들을 매료시킨다.",
-     "chars": [
-      {
-       "c": "丹",
-       "hun": "붉을",
-       "eum": "단",
-       "en": ""
-      },
-      {
-       "c": "楓",
-       "hun": "단풍나무",
-       "eum": "풍",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "줄이다",
-     "hanja": "",
-     "en": "to reduce something",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    },
-    {
-     "ko": "자격",
-     "hanja": "資格",
-     "en": "qualifications",
-     "grade": "",
-     "pos": "",
-     "example": "KBO FA 시장 개장! 원태인·구자욱·양의지 등 28명 자격 공시",
-     "chars": [
-      {
-       "c": "資",
-       "hun": "재물",
-       "eum": "자",
-       "en": "resources"
-      },
-      {
-       "c": "格",
-       "hun": "격식",
-       "eum": "격",
-       "en": "standard, rule"
-      }
-     ]
-    },
-    {
-     "ko": "소매",
-     "hanja": "小賣",
-     "en": "sleeve; retail",
-     "grade": "",
-     "pos": "",
-     "example": "윤아, 크롭 민소매 입고 뽐낸 한 줌 허리…비결은 공복 ‘이 운동’",
-     "chars": [
-      {
-       "c": "小",
-       "hun": "작을",
-       "eum": "소",
-       "en": "small"
-      },
-      {
-       "c": "賣",
-       "hun": "팔",
-       "eum": "매",
-       "en": "sell"
-      }
-     ]
-    },
-    {
-     "ko": "예비군",
-     "hanja": "豫備軍",
-     "en": "armed reserve, reservists",
-     "grade": "",
-     "pos": "",
-     "example": "월드스타도 예외 없다…BTS 뷔, 첫 예비군 소화",
-     "chars": [
-      {
-       "c": "豫",
-       "hun": "미리",
-       "eum": "예",
-       "en": "beforehand"
-      },
-      {
-       "c": "備",
-       "hun": "갖출",
-       "eum": "비",
-       "en": "prepare"
-      },
-      {
-       "c": "軍",
-       "hun": "군사",
-       "eum": "군",
-       "en": "army, soldier"
-      }
-     ]
-    },
-    {
-     "ko": "일상",
-     "hanja": "日常",
-     "en": "daily life",
-     "grade": "",
-     "pos": "",
-     "example": "BTS 뷔, 예비군복 입은 김태형의 일상…“대충 이러고 살아요”",
-     "chars": [
-      {
-       "c": "日",
-       "hun": "날",
-       "eum": "일",
-       "en": "day; sun"
-      },
-      {
-       "c": "常",
-       "hun": "떳떳할",
-       "eum": "상",
-       "en": "constant, usual"
-      }
-     ]
-    },
-    {
-     "ko": "역할",
-     "hanja": "役割",
-     "en": "a role or part",
-     "grade": "",
-     "pos": "",
-     "example": "조현 \"한반도 평화 한중 공동 이익\"…中 왕이 \"건설적 역할 지속할 것\" - 머니투데이",
-     "chars": [
-      {
-       "c": "役",
-       "hun": "부릴",
-       "eum": "역",
-       "en": ""
-      },
-      {
-       "c": "割",
-       "hun": "벨",
-       "eum": "할",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "항공",
-     "hanja": "航空",
-     "en": "aviation",
-     "grade": "",
-     "pos": "",
-     "example": "美항공관제 장애에 유럽발 미국행 항공편 전면 중단",
-     "chars": [
-      {
-       "c": "航",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "空",
-       "hun": "빌",
-       "eum": "공",
-       "en": "empty; sky"
-      }
-     ]
-    },
-    {
-     "ko": "전면",
-     "hanja": "全面",
-     "en": "all sides, all aspects; front side",
-     "grade": "",
-     "pos": "",
-     "example": "美항공관제 장애에 유럽발 미국행 항공편 전면 중단",
-     "chars": [
-      {
-       "c": "全",
-       "hun": "온전",
-       "eum": "전",
-       "en": "whole"
-      },
-      {
-       "c": "面",
-       "hun": "낯",
-       "eum": "면",
-       "en": "face; side"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-15",
    "topics": [
@@ -5318,6 +5055,100 @@
      "chars": []
     }
    ],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "topics": [
+    "재판",
+    "전청조",
+    "김희애",
+    "김도현",
+    "ppi",
+    "유럽",
+    "이마트 트레이더스",
+    "내일 날씨",
+    "강제 징수",
+    "공유"
+   ],
+   "words": [
+    {
+     "ko": "집회",
+     "hanja": "集會",
+     "en": "assembly, rally",
+     "grade": "",
+     "pos": "",
+     "example": "'집회서 폭행' 한동훈 \"전 괜찮다…민주공화국 수호 힘모을 때\"",
+     "chars": [
+      {
+       "c": "集",
+       "hun": "모을",
+       "eum": "집",
+       "en": "gather"
+      },
+      {
+       "c": "會",
+       "hun": "모일",
+       "eum": "회",
+       "en": "meet, gather"
+      }
+     ]
+    },
+    {
+     "ko": "규탄",
+     "hanja": "糾彈",
+     "en": "censure; denunciation",
+     "grade": "",
+     "pos": "",
+     "example": "(경산=연합뉴스) 김선형 기자 = 대법원장 탄핵 추진 규탄 집회에 참석한 무소속 한동훈 의원에게 에코백을 휘두른 70대 여성이 경찰에 붙잡혔다.",
+     "chars": [
+      {
+       "c": "糾",
+       "hun": "꼴",
+       "eum": "규",
+       "en": ""
+      },
+      {
+       "c": "彈",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "사기",
+     "hanja": "詐欺",
+     "en": "fraud; swindle; unfairly strong",
+     "grade": "",
+     "pos": "",
+     "example": "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극",
+     "chars": [
+      {
+       "c": "詐",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "欺",
+       "hun": "속일",
+       "eum": "기",
+       "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [],
    "subjects": {
     "math": [],
     "science": [],
