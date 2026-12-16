@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T15:04:39Z",
+ "generated": "2026-12-16T09:19:05Z",
  "days": [
   {
    "date": "2026-11-15",
@@ -5069,86 +5069,256 @@
   {
    "date": "2026-12-16",
    "topics": [
-    "재판",
-    "전청조",
-    "김희애",
-    "김도현",
-    "ppi",
-    "유럽",
-    "이마트 트레이더스",
-    "내일 날씨",
-    "강제 징수",
-    "공유"
+    "김영옥",
+    "외국인",
+    "india vs sri lanka",
+    "자녀",
+    "한국은행",
+    "강예원",
+    "밥은영",
+    "창원시",
+    "마비노기 모바일",
+    "임웅순"
    ],
    "words": [
     {
-     "ko": "집회",
-     "hanja": "集會",
-     "en": "assembly, rally",
+     "ko": "반영",
+     "hanja": "反映",
+     "en": "reflection",
      "grade": "",
      "pos": "",
-     "example": "'집회서 폭행' 한동훈 \"전 괜찮다…민주공화국 수호 힘모을 때\"",
+     "example": "\"세종시 접근성 개선\"…세종~완주 고속도 등 국가계획 반영",
      "chars": [
       {
-       "c": "集",
-       "hun": "모을",
-       "eum": "집",
-       "en": "gather"
+       "c": "反",
+       "hun": "돌이킬",
+       "eum": "반",
+       "en": "reverse, oppose"
       },
       {
-       "c": "會",
-       "hun": "모일",
-       "eum": "회",
-       "en": "meet, gather"
+       "c": "映",
+       "hun": "비칠",
+       "eum": "영",
+       "en": "reflect, project"
       }
      ]
     },
     {
-     "ko": "규탄",
-     "hanja": "糾彈",
-     "en": "censure; denunciation",
+     "ko": "민폐",
+     "hanja": "民弊",
+     "en": "nuisance; annoyance",
      "grade": "",
      "pos": "",
-     "example": "(경산=연합뉴스) 김선형 기자 = 대법원장 탄핵 추진 규탄 집회에 참석한 무소속 한동훈 의원에게 에코백을 휘두른 70대 여성이 경찰에 붙잡혔다.",
+     "example": "김영옥, 촬영장 민폐 배우에 일침 \"그만해라, 미친 X야\"",
      "chars": [
       {
-       "c": "糾",
-       "hun": "꼴",
+       "c": "民",
+       "hun": "백성",
+       "eum": "민",
+       "en": "the people"
+      },
+      {
+       "c": "弊",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "달라지다",
+     "hanja": "",
+     "en": "to become different; to change or diverge over time",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "배달",
+     "hanja": "配達",
+     "en": "delivery; distribution; home delivery of food",
+     "grade": "",
+     "pos": "",
+     "example": "청담동 아파트, 배민·쿠팡에도 공문 \"플랫폼과 배달기사 문제\"",
+     "chars": [
+      {
+       "c": "配",
+       "hun": "짝",
+       "eum": "배",
+       "en": ""
+      },
+      {
+       "c": "達",
+       "hun": "통달할",
+       "eum": "달",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "미치다",
+     "hanja": "",
+     "en": "to go crazy, to become insane; to be crazy",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "챙기다",
+     "hanja": "",
+     "en": "to collect or pack; to put aright, to set in order",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    }
+   ],
+   "stories": [
+    {
+     "title": "에펨코리아",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "에펨코리아(FMKorea), 줄여서 펨코는 2008년 설립된 대한민국의 인터넷 커뮤니티이다.",
+       ""
+      ],
+      [
+       "축구 게임인 풋볼 매니저를 다루는 곳이었으나 규모가 커지며 종합 커뮤니티로 발전하였다.",
+       ""
+      ],
+      [
+       "2022년 10월 기준으로 대한민국 사이트 접속자수 6위, 커뮤니티로는 2위 규모의 사이트이다.",
+       ""
+      ],
+      [
+       "주간조선에 따르면 에펨코리아는 주로 해외축구, 게임을 즐기는 남성 유저들로 이루어져 있다.",
+       ""
+      ]
+     ],
+     "vocab": [
+      [
+       "규모",
+       "規模",
+       "scale or dimensions; framework"
+      ],
+      [
+       "종합",
+       "綜合",
+       "integration, combination; colligation"
+      ],
+      [
+       "발전",
+       "發展",
+       "development; growth; power generation"
+      ],
+      [
+       "기준",
+       "基準",
+       "a fundamental standard or criterion"
+      ],
+      [
+       "사이트",
+       "",
+       "site, website"
+      ],
+      [
+       "해외",
+       "海外",
+       "overseas; foreign countries"
+      ],
+      [
+       "남성",
+       "男性",
+       "male, men"
+      ],
+      [
+       "유저",
+       "",
+       "user"
+      ]
+     ],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": [
+      {
+       "c": "規",
+       "hun": "법",
        "eum": "규",
-       "en": ""
+       "en": "rule"
       },
       {
-       "c": "彈",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "사기",
-     "hanja": "詐欺",
-     "en": "fraud; swindle; unfairly strong",
-     "grade": "",
-     "pos": "",
-     "example": "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극",
-     "chars": [
+       "c": "模",
+       "hun": "본뜰",
+       "eum": "모",
+       "en": "copy, model"
+      },
       {
-       "c": "詐",
+       "c": "綜",
        "hun": "",
        "eum": "",
        "en": ""
       },
       {
-       "c": "欺",
-       "hun": "속일",
+       "c": "合",
+       "hun": "합할",
+       "eum": "합",
+       "en": "combine"
+      },
+      {
+       "c": "發",
+       "hun": "필",
+       "eum": "발",
+       "en": "bloom; set off"
+      },
+      {
+       "c": "展",
+       "hun": "펼",
+       "eum": "전",
+       "en": "unfold, display"
+      },
+      {
+       "c": "基",
+       "hun": "터",
        "eum": "기",
        "en": ""
+      },
+      {
+       "c": "準",
+       "hun": "준할",
+       "eum": "준",
+       "en": "standard; level"
+      },
+      {
+       "c": "海",
+       "hun": "바다",
+       "eum": "해",
+       "en": "sea"
+      },
+      {
+       "c": "外",
+       "hun": "바깥",
+       "eum": "외",
+       "en": "outside"
+      },
+      {
+       "c": "男",
+       "hun": "사내",
+       "eum": "남",
+       "en": "man"
+      },
+      {
+       "c": "性",
+       "hun": "성품",
+       "eum": "성",
+       "en": "nature"
       }
      ]
     }
    ],
-   "stories": [],
    "subjects": {
     "math": [],
     "science": [],
