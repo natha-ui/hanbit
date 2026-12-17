@@ -1,161 +1,6 @@
 {
- "generated": "2026-12-16T09:19:05Z",
+ "generated": "2026-12-17T01:34:10Z",
  "days": [
-  {
-   "date": "2026-11-15",
-   "topics": [
-    "롤 인벤",
-    "육군사관학교",
-    "함덕주",
-    "마우리시오 포체티노",
-    "맨붕",
-    "sk하이닉스",
-    "100일의 거짓말",
-    "[오수경의 TVIEW]",
-    "메이저 리그 베이스볼",
-    "엘리나 스비톨리나"
-   ],
-   "words": [
-    {
-     "ko": "사관학교",
-     "hanja": "士官學校",
-     "en": "military academy",
-     "grade": "",
-     "pos": "",
-     "example": "[보도정정] 국군사관학교 창설 기본계획 수정안은 확정된 바 없으며 각군 총장을 비롯하여 다양한 계층의 의견을 수렴하고 있습니다.",
-     "chars": [
-      {
-       "c": "士",
-       "hun": "선비",
-       "eum": "사",
-       "en": ""
-      },
-      {
-       "c": "官",
-       "hun": "벼슬",
-       "eum": "관",
-       "en": "official"
-      },
-      {
-       "c": "學",
-       "hun": "배울",
-       "eum": "학",
-       "en": "learn"
-      },
-      {
-       "c": "校",
-       "hun": "학교",
-       "eum": "교",
-       "en": "school"
-      }
-     ]
-    },
-    {
-     "ko": "폭행",
-     "hanja": "暴行",
-     "en": "assault; act of violence",
-     "grade": "",
-     "pos": "",
-     "example": "성매매 미끼 모텔 유인해 폭행·금품 갈취 시도 20대 징역 1년",
-     "chars": [
-      {
-       "c": "暴",
-       "hun": "나타날",
-       "eum": "폭",
-       "en": ""
-      },
-      {
-       "c": "行",
-       "hun": "다닐",
-       "eum": "행",
-       "en": "go, act"
-      }
-     ]
-    },
-    {
-     "ko": "일부",
-     "hanja": "一部",
-     "en": "part of a whole",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": [
-      {
-       "c": "一",
-       "hun": "한",
-       "eum": "일",
-       "en": "one"
-      },
-      {
-       "c": "部",
-       "hun": "떼",
-       "eum": "부",
-       "en": "part, section"
-      }
-     ]
-    },
-    {
-     "ko": "비롯하다",
-     "hanja": "",
-     "en": "to begin or originate (in)",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    },
-    {
-     "ko": "아웃",
-     "hanja": "",
-     "en": "out (removal from play in baseball, other games)",
-     "grade": "",
-     "pos": "",
-     "example": "함덕주, 옵트아웃 행사…시장 나와 새 둥지 찾는다",
-     "chars": []
-    },
-    {
-     "ko": "기회",
-     "hanja": "機會",
-     "en": "opportunity",
-     "grade": "",
-     "pos": "",
-     "example": "눈물 흘린 포체티노 “맨유 같은 기회 거절하기 어려워”",
-     "chars": [
-      {
-       "c": "機",
-       "hun": "틀",
-       "eum": "기",
-       "en": "machine"
-      },
-      {
-       "c": "會",
-       "hun": "모일",
-       "eum": "회",
-       "en": "meet, gather"
-      }
-     ]
-    },
-    {
-     "ko": "꺾다",
-     "hanja": "",
-     "en": "to snap, to pluck (e.g. a branch, a flower)",
-     "grade": "",
-     "pos": "",
-     "example": "",
-     "chars": []
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-16",
    "topics": [
@@ -5315,6 +5160,298 @@
        "hun": "성품",
        "eum": "성",
        "en": "nature"
+      }
+     ]
+    }
+   ],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "topics": [
+    "채무",
+    "한국경제",
+    "나는솔로 35기",
+    "정청래",
+    "당진시",
+    "인벤",
+    "카트라이더 cbt",
+    "윤성한",
+    "스페이스 엑스 스타링크",
+    "제32보병사단"
+   ],
+   "words": [
+    {
+     "ko": "인프라",
+     "hanja": "",
+     "en": "infrastructure",
+     "grade": "",
+     "pos": "",
+     "example": "예탁원, 8년 만에 '자본시장 인프라의 이해' 전면개정판 발간",
+     "chars": []
+    },
+    {
+     "ko": "모집",
+     "hanja": "募集",
+     "en": "recruitment",
+     "grade": "",
+     "pos": "",
+     "example": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
+     "chars": [
+      {
+       "c": "募",
+       "hun": "모을",
+       "eum": "모",
+       "en": ""
+      },
+      {
+       "c": "集",
+       "hun": "모을",
+       "eum": "집",
+       "en": "gather"
+      }
+     ]
+    },
+    {
+     "ko": "채무",
+     "hanja": "債務",
+     "en": "debt; liabilities",
+     "grade": "",
+     "pos": "",
+     "example": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+     "chars": [
+      {
+       "c": "債",
+       "hun": "빚",
+       "eum": "채",
+       "en": "debt"
+      },
+      {
+       "c": "務",
+       "hun": "힘쓸",
+       "eum": "무",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "솔로",
+     "hanja": "",
+     "en": "a single person; a person without a romantic partner; solo",
+     "grade": "",
+     "pos": "",
+     "example": "나는솔로 35기",
+     "chars": []
+    },
+    {
+     "ko": "분위기",
+     "hanja": "雰圍氣",
+     "en": "intellectual atmosphere or environment; physical surroundings",
+     "grade": "",
+     "pos": "",
+     "example": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
+     "chars": [
+      {
+       "c": "雰",
+       "hun": "안개",
+       "eum": "분",
+       "en": ""
+      },
+      {
+       "c": "圍",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "氣",
+       "hun": "기운",
+       "eum": "기",
+       "en": "energy, air, spirit"
+      }
+     ]
+    },
+    {
+     "ko": "단타",
+     "hanja": "單打",
+     "en": "A base hit after choking up on the bat",
+     "grade": "",
+     "pos": "",
+     "example": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
+     "chars": [
+      {
+       "c": "單",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "打",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [
+    {
+     "title": "채무",
+     "en": "",
+     "lvl": 4,
+     "lines": [
+      [
+       "채무(債務)란 채권관계에서 어떤 급부를 이행해야 하는 의무를 뜻한다.",
+       ""
+      ],
+      [
+       "채권관계에서 채무를 지는 사람을 채무자라고 하며, 채무자는 채권자에게 재화나 현금으로 채무를 갚아나가야 한다.",
+       ""
+      ],
+      [
+       "그러한 돈을 빚이라고 한다.",
+       ""
+      ],
+      [
+       "만일 채무자가 채권자의 채무(어음같은 기간이 정해진 채무)를 기한이내에 갚지 못할 경우 부도로 처리된다.",
+       ""
+      ],
+      [
+       "일반적으로, 채무는 회계상에서 비용으로 처리되며, 자산으로 인식된다.",
+       ""
+      ]
+     ],
+     "vocab": [
+      [
+       "채무",
+       "債務",
+       "debt; liabilities"
+      ],
+      [
+       "채권",
+       "債券",
+       "bond; creditor's rights"
+      ],
+      [
+       "관계",
+       "關係",
+       "connection; relationship"
+      ],
+      [
+       "이행",
+       "履行",
+       "fulfillment; performance; execution; implementation; transition; changeover; shift"
+      ],
+      [
+       "의무",
+       "義務",
+       "duty, obligation"
+      ],
+      [
+       "사람",
+       "",
+       "human being, person; a person"
+      ],
+      [
+       "채무자",
+       "債務者",
+       "debtor"
+      ],
+      [
+       "채권자",
+       "債權者",
+       "creditor"
+      ],
+      [
+       "재화",
+       "財貨",
+       "goods and services; property, supplies"
+      ]
+     ],
+     "quiz": [],
+     "source": "https://ko.wikipedia.org/wiki/%EC%B1%84%EB%AC%B4",
+     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
+     "chars": [
+      {
+       "c": "債",
+       "hun": "빚",
+       "eum": "채",
+       "en": "debt"
+      },
+      {
+       "c": "務",
+       "hun": "힘쓸",
+       "eum": "무",
+       "en": ""
+      },
+      {
+       "c": "券",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "關",
+       "hun": "빗장",
+       "eum": "관",
+       "en": ""
+      },
+      {
+       "c": "係",
+       "hun": "맬",
+       "eum": "계",
+       "en": ""
+      },
+      {
+       "c": "履",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "行",
+       "hun": "다닐",
+       "eum": "행",
+       "en": "go, act"
+      },
+      {
+       "c": "義",
+       "hun": "옳을",
+       "eum": "의",
+       "en": "righteousness"
+      },
+      {
+       "c": "者",
+       "hun": "놈",
+       "eum": "자",
+       "en": "person (who does)"
+      },
+      {
+       "c": "權",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "財",
+       "hun": "재물",
+       "eum": "재",
+       "en": "wealth"
+      },
+      {
+       "c": "貨",
+       "hun": "",
+       "eum": "",
+       "en": ""
       }
      ]
     }
