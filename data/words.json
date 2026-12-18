@@ -1,254 +1,6 @@
 {
- "generated": "2026-12-17T23:47:39Z",
+ "generated": "2026-12-18T23:51:09Z",
  "days": [
-  {
-   "date": "2026-11-17",
-   "topics": [
-    "예비소집일",
-    "[지지대] 흔들리지 말고 당당하게",
-    "피의자",
-    "상장",
-    "너구리",
-    "2027",
-    "미스터트롯4",
-    "서울고등법원",
-    "풍자",
-    "유학생"
-   ],
-   "words": [
-    {
-     "ko": "행위",
-     "hanja": "行爲",
-     "en": "an act or behavior",
-     "grade": "",
-     "pos": "",
-     "example": "세무사 가짜 수석, 경찰에 ‘계산기’ 증거 자료 제출…“부정행위 사용” 실토",
-     "chars": [
-      {
-       "c": "行",
-       "hun": "다닐",
-       "eum": "행",
-       "en": "go, act"
-      },
-      {
-       "c": "爲",
-       "hun": "할",
-       "eum": "위",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "기기",
-     "hanja": "",
-     "en": "machine, device, equipment, instrument; a bowl or other container for go stones",
-     "grade": "",
-     "pos": "",
-     "example": "수능 수험생 여러분! 전자기기 가져오지 마세요! - 카드/한컷 | 멀티미디어",
-     "chars": []
-    },
-    {
-     "ko": "부정",
-     "hanja": "否定",
-     "en": "negation; indeterminacy; variability",
-     "grade": "",
-     "pos": "",
-     "example": "세무사 가짜 수석, 경찰에 ‘계산기’ 증거 자료 제출…“부정행위 사용” 실토",
-     "chars": [
-      {
-       "c": "否",
-       "hun": "아닐",
-       "eum": "부",
-       "en": ""
-      },
-      {
-       "c": "定",
-       "hun": "정할",
-       "eum": "정",
-       "en": "decide, fix"
-      }
-     ]
-    },
-    {
-     "ko": "스마트",
-     "hanja": "",
-     "en": "smart",
-     "grade": "",
-     "pos": "",
-     "example": "[속보] 한 총리 \"수능서 스마트기기 원천 차단‥안경·시계 전수검사\"",
-     "chars": []
-    },
-    {
-     "ko": "징계",
-     "hanja": "懲戒",
-     "en": "discipline, disciplinary action",
-     "grade": "",
-     "pos": "",
-     "example": "'면허정지 수준' 음주운전 서울고법 판사에 감봉 1개월 징계",
-     "chars": [
-      {
-       "c": "懲",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "戒",
-       "hun": "경계할",
-       "eum": "계",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "고장",
-     "hanja": "故障",
-     "en": "breakdown; a populated district; a town",
-     "grade": "",
-     "pos": "",
-     "example": "“AI로 발전설비 고장 사전에 예측한다”…두산에너빌리티, 발전운영기술교류회 개최",
-     "chars": [
-      {
-       "c": "故",
-       "hun": "옛",
-       "eum": "고",
-       "en": ""
-      },
-      {
-       "c": "障",
-       "hun": "막을",
-       "eum": "장",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "사전",
-     "hanja": "辭典",
-     "en": "dictionary; encyclopedia",
-     "grade": "",
-     "pos": "",
-     "example": "“AI로 발전설비 고장 사전에 예측한다”…두산에너빌리티, 발전운영기술교류회 개최",
-     "chars": [
-      {
-       "c": "辭",
-       "hun": "말씀",
-       "eum": "사",
-       "en": ""
-      },
-      {
-       "c": "典",
-       "hun": "법",
-       "eum": "전",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "치료제",
-     "hanja": "治療劑",
-     "en": "medicine, medical drug, medical treatment",
-     "grade": "",
-     "pos": "",
-     "example": "나이지리아 북부에서 디프테리아가 다시 번지고 있다. 국경없는의사회는 치료제인 항독소와 백신이 모자라 아동 수천 명이 위험하다고 경고했다.",
-     "chars": [
-      {
-       "c": "治",
-       "hun": "다스릴",
-       "eum": "치",
-       "en": "govern; cure"
-      },
-      {
-       "c": "療",
-       "hun": "병고칠",
-       "eum": "료",
-       "en": "heal"
-      },
-      {
-       "c": "劑",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "디지털",
-     "hanja": "",
-     "en": "digital",
-     "grade": "",
-     "pos": "",
-     "example": "스트레이 키즈 아이엔, 솔로 디지털 싱글 '노 리턴' 발표",
-     "chars": []
-    },
-    {
-     "ko": "위성",
-     "hanja": "衛星",
-     "en": "satellite",
-     "grade": "",
-     "pos": "",
-     "example": "[영상] 아마존 위성 실은 벌컨 로켓 추락…스타링크 대항마 '레오' 제동",
-     "chars": [
-      {
-       "c": "衛",
-       "hun": "지킬",
-       "eum": "위",
-       "en": ""
-      },
-      {
-       "c": "星",
-       "hun": "별",
-       "eum": "성",
-       "en": "star"
-      }
-     ]
-    }
-   ],
-   "stories": [
-    {
-     "title": "문화방송",
-     "en": "",
-     "lvl": 4,
-     "lines": [
-      [
-       "문화방송(文化放送, 영어: Munhwa Broadcasting Corporation, 약칭 MBC)은 서울특별시에 본사를 둔 대한민국의 지상파 방송사이다.",
-       ""
-      ],
-      [
-       "1961년 12월 2일 서울에서 라디오 방송을 시작했고, 1969년 8월 8일 텔레비전 방송을 개시하였다.",
-       ""
-      ],
-      [
-       "텔레비전 채널 MBC TV와 라디오 채널 표준FM·FM4U를 운영하며, 전국 16개 지역 계열사와 함께 방송망을 구성한다.",
-       ""
-      ],
-      [
-       "자회사 MBC 플러스와 아이엠비씨를 통해 유료 방송 채널과 인터넷 사업도 한다.",
-       ""
-      ],
-      [
-       "본사는 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.",
-       ""
-      ]
-     ],
-     "vocab": [],
-     "quiz": [],
-     "source": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
-     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
-     "chars": []
-    }
-   ],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-18",
    "topics": [
@@ -5279,6 +5031,254 @@
        "hun": "",
        "eum": "",
        "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "topics": [
+    "매일경제신문",
+    "연금",
+    "안재현",
+    "한준호",
+    "s&p 500",
+    "개",
+    "ionq",
+    "tqqq",
+    "나스닥 지수",
+    "사직야구장"
+   ],
+   "words": [
+    {
+     "ko": "적자",
+     "hanja": "赤字",
+     "en": "deficit, in the red; legitimate child (son)",
+     "grade": "",
+     "pos": "",
+     "example": "트럼프 \"무역적자 해결못하면 주한미군 철수…韓, 공짜 軍지원 받아\"(종합)",
+     "chars": [
+      {
+       "c": "赤",
+       "hun": "붉을",
+       "eum": "적",
+       "en": ""
+      },
+      {
+       "c": "字",
+       "hun": "글자",
+       "eum": "자",
+       "en": "letter, character"
+      }
+     ]
+    },
+    {
+     "ko": "주한",
+     "hanja": "駐韓",
+     "en": "stationing in South Korea",
+     "grade": "",
+     "pos": "",
+     "example": "트럼프 \"무역적자 해결못하면 주한미군 철수…韓, 공짜 軍지원 받아\"(종합)",
+     "chars": [
+      {
+       "c": "駐",
+       "hun": "머무를",
+       "eum": "주",
+       "en": "stay, park"
+      },
+      {
+       "c": "韓",
+       "hun": "나라",
+       "eum": "한",
+       "en": "Korea (Han)"
+      }
+     ]
+    },
+    {
+     "ko": "질문",
+     "hanja": "質問",
+     "en": "a question",
+     "grade": "",
+     "pos": "",
+     "example": "李대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"(종합)",
+     "chars": [
+      {
+       "c": "質",
+       "hun": "바탕",
+       "eum": "질",
+       "en": "substance, quality"
+      },
+      {
+       "c": "問",
+       "hun": "물을",
+       "eum": "문",
+       "en": "ask"
+      }
+     ]
+    },
+    {
+     "ko": "서명",
+     "hanja": "署名",
+     "en": "signature, autograph",
+     "grade": "",
+     "pos": "",
+     "example": "사직야구장 재건축 추진협, 서지영 의원에 7만7106명 서명부 전달",
+     "chars": [
+      {
+       "c": "署",
+       "hun": "마을",
+       "eum": "서",
+       "en": "office"
+      },
+      {
+       "c": "名",
+       "hun": "이름",
+       "eum": "명",
+       "en": "name; famous"
+      }
+     ]
+    },
+    {
+     "ko": "손실",
+     "hanja": "損失",
+     "en": "loss",
+     "grade": "",
+     "pos": "",
+     "example": "비트코인 미실현손실 538조원…4년 전 약세장의 두배",
+     "chars": [
+      {
+       "c": "損",
+       "hun": "덜",
+       "eum": "손",
+       "en": "lose, damage"
+      },
+      {
+       "c": "失",
+       "hun": "잃을",
+       "eum": "실",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "사례",
+     "hanja": "事例",
+     "en": "precedent; example",
+     "grade": "",
+     "pos": "",
+     "example": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근 대규모 재개발 구역에서 토양 오염 사례가 이어지고 있다.",
+     "chars": [
+      {
+       "c": "事",
+       "hun": "일",
+       "eum": "사",
+       "en": "matter, affair"
+      },
+      {
+       "c": "例",
+       "hun": "법식",
+       "eum": "례",
+       "en": "example"
+      }
+     ]
+    },
+    {
+     "ko": "경고",
+     "hanja": "警告",
+     "en": "warning",
+     "grade": "",
+     "pos": "",
+     "example": "이스라엘 총리, 우파 반정부 시위에 \"용납않겠다\" 경고",
+     "chars": [
+      {
+       "c": "警",
+       "hun": "깨우칠",
+       "eum": "경",
+       "en": "warn"
+      },
+      {
+       "c": "告",
+       "hun": "고할",
+       "eum": "고",
+       "en": "tell, announce"
+      }
+     ]
+    },
+    {
+     "ko": "방어",
+     "hanja": "防禦",
+     "en": "defense; the Japanese amberjack ()",
+     "grade": "",
+     "pos": "",
+     "example": "李대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"(종합)",
+     "chars": [
+      {
+       "c": "防",
+       "hun": "막을",
+       "eum": "방",
+       "en": "defend"
+      },
+      {
+       "c": "禦",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "회견",
+     "hanja": "會見",
+     "en": "interview",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": [
+      {
+       "c": "會",
+       "hun": "모일",
+       "eum": "회",
+       "en": "meet, gather"
+      },
+      {
+       "c": "見",
+       "hun": "볼",
+       "eum": "견",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "제품",
+     "hanja": "製品",
+     "en": "product, manufacture",
+     "grade": "",
+     "pos": "",
+     "example": "▲ 동원F&amp;B의 이너뷰티 브랜드 '뷰틱'은 인플루언서 김무비와 공동 개발한 액상 스틱형 제품 '페이스 브이 이지 샷'을 출시했다.",
+     "chars": [
+      {
+       "c": "製",
+       "hun": "지을",
+       "eum": "제",
+       "en": "manufacture"
+      },
+      {
+       "c": "品",
+       "hun": "물건",
+       "eum": "품",
+       "en": "goods; quality"
       }
      ]
     }
