@@ -1,242 +1,6 @@
 {
- "generated": "2026-12-18T23:51:09Z",
+ "generated": "2026-12-19T23:21:08Z",
  "days": [
-  {
-   "date": "2026-11-18",
-   "topics": [
-    "삼천당제약",
-    "탄약",
-    "변요한",
-    "음료",
-    "금양",
-    "공무원연금공단",
-    "카르다노",
-    "메가커피"
-   ],
-   "words": [
-    {
-     "ko": "징역",
-     "hanja": "懲役",
-     "en": "imprisonment ; prison sentence",
-     "grade": "",
-     "pos": "",
-     "example": "'체포지시 없었다' 허위 발언…조태용, 징역 2년6개월 확정(종합)",
-     "chars": [
-      {
-       "c": "懲",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "役",
-       "hun": "부릴",
-       "eum": "역",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "음료",
-     "hanja": "飮料",
-     "en": "drink, beverage",
-     "grade": "",
-     "pos": "",
-     "example": "이마트24, '옐로우' 차음료 2종 출시…헬시 플레저 수요 공략",
-     "chars": [
-      {
-       "c": "飮",
-       "hun": "마실",
-       "eum": "음",
-       "en": "drink"
-      },
-      {
-       "c": "料",
-       "hun": "헤아릴",
-       "eum": "료",
-       "en": "material; fee"
-      }
-     ]
-    },
-    {
-     "ko": "서비스",
-     "hanja": "",
-     "en": "service; the act of giving away something or doing something for free, as a gift or free service for someone; on the hou",
-     "grade": "",
-     "pos": "",
-     "example": "법제처, 입법참고 모델에 '디지털 저장매체 파기서비스' 등 선정",
-     "chars": []
-    },
-    {
-     "ko": "성장",
-     "hanja": "成長",
-     "en": "growth, expansion; the warden of a castle",
-     "grade": "",
-     "pos": "",
-     "example": "(서울=연합뉴스) 장하나 기자 = 내년에는 중국과 미국의 내수 시장이 회복하며 소폭 성장할 것이라는 전망이 나왔다.",
-     "chars": [
-      {
-       "c": "成",
-       "hun": "이룰",
-       "eum": "성",
-       "en": "achieve"
-      },
-      {
-       "c": "長",
-       "hun": "긴",
-       "eum": "장",
-       "en": "long; eldest; chief"
-      }
-     ]
-    },
-    {
-     "ko": "절차",
-     "hanja": "節次",
-     "en": "procedures",
-     "grade": "",
-     "pos": "",
-     "example": "금양, 분기보고서 미제출로 상장폐지 사유 추가…가처분 결과까지 절차 보류",
-     "chars": [
-      {
-       "c": "節",
-       "hun": "마디",
-       "eum": "절",
-       "en": "joint; season, festival"
-      },
-      {
-       "c": "次",
-       "hun": "버금",
-       "eum": "차",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "본격",
-     "hanja": "本格",
-     "en": "genuine; authentic (to tradition)",
-     "grade": "",
-     "pos": "",
-     "example": "(평창=연합뉴스) 유형재 기자 = 모나용평스키장이 22일 개장하고 본격적인 운영을 시작한다.",
-     "chars": [
-      {
-       "c": "本",
-       "hun": "근본",
-       "eum": "본",
-       "en": "root, origin"
-      },
-      {
-       "c": "格",
-       "hun": "격식",
-       "eum": "격",
-       "en": "standard, rule"
-      }
-     ]
-    },
-    {
-     "ko": "구분",
-     "hanja": "區分",
-     "en": "category; classification; division",
-     "grade": "",
-     "pos": "",
-     "example": "선문대, 전공 구분 없는 AI 교육혁신 본격 추진…교육과정 개편",
-     "chars": [
-      {
-       "c": "區",
-       "hun": "구역",
-       "eum": "구",
-       "en": ""
-      },
-      {
-       "c": "分",
-       "hun": "나눌",
-       "eum": "분",
-       "en": "divide; minute"
-      }
-     ]
-    },
-    {
-     "ko": "과정",
-     "hanja": "課程",
-     "en": "process, a course of events; course",
-     "grade": "",
-     "pos": "",
-     "example": "선문대, 전공 구분 없는 AI 교육혁신 본격 추진…교육과정 개편",
-     "chars": [
-      {
-       "c": "課",
-       "hun": "과정",
-       "eum": "과",
-       "en": ""
-      },
-      {
-       "c": "程",
-       "hun": "한도",
-       "eum": "정",
-       "en": "limit; journey"
-      }
-     ]
-    },
-    {
-     "ko": "최소",
-     "hanja": "最少",
-     "en": "minimum; the youngest",
-     "grade": "",
-     "pos": "",
-     "example": "(산청=연합뉴스) 박정헌 기자 = 경남 산청군은 겨울철 대설·폭설 등으로 인한 피해를 최소화하기 위한 설해대책을 수립했다고 18일 밝혔다.",
-     "chars": [
-      {
-       "c": "最",
-       "hun": "가장",
-       "eum": "최",
-       "en": ""
-      },
-      {
-       "c": "少",
-       "hun": "적을",
-       "eum": "소",
-       "en": "few; young"
-      }
-     ]
-    }
-   ],
-   "stories": [
-    {
-     "title": "삼천당제약",
-     "en": "",
-     "lvl": 4,
-     "lines": [
-      [
-       "삼천당제약 주식회사(三千堂製藥 株式會社)는 흔히 SCD로 약칭되며, 전문 의약품의 개발, 제조 및 판매를 영위하는 대한민국의 제약 회사이다.",
-       ""
-      ],
-      [
-       "1943년에 설립되었으며 본사는 서울특별시 서초구에 위치해 있고, 경기도 화성시 향남제약단지에 제조 시설을 두고 있다.",
-       ""
-      ],
-      [
-       "SCD는 한국거래소에 상장되어 있다.",
-       ""
-      ]
-     ],
-     "vocab": [],
-     "quiz": [],
-     "source": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%B2%9C%EB%8B%B9%EC%A0%9C%EC%95%BD",
-     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
-     "chars": []
-    }
-   ],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-19",
    "topics": [
@@ -5279,6 +5043,232 @@
        "hun": "물건",
        "eum": "품",
        "en": "goods; quality"
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "topics": [
+    "엔비디아",
+    "유럽 의회",
+    "김혜윤",
+    "롯데 자이언츠",
+    "왕즈이",
+    "마인츠 05 대 1. fc 쾰른",
+    "부동산",
+    "라이언 와이스"
+   ],
+   "words": [
+    {
+     "ko": "복귀",
+     "hanja": "復歸",
+     "en": "return",
+     "grade": "",
+     "pos": "",
+     "example": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+     "chars": [
+      {
+       "c": "復",
+       "hun": "돌아올",
+       "eum": "복",
+       "en": ""
+      },
+      {
+       "c": "歸",
+       "hun": "돌아갈",
+       "eum": "귀",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "이사회",
+     "hanja": "理事會",
+     "en": "board of directors; council",
+     "grade": "",
+     "pos": "",
+     "example": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+     "chars": [
+      {
+       "c": "理",
+       "hun": "다스릴",
+       "eum": "리",
+       "en": "reason, principle"
+      },
+      {
+       "c": "事",
+       "hun": "일",
+       "eum": "사",
+       "en": "matter, affair"
+      },
+      {
+       "c": "會",
+       "hun": "모일",
+       "eum": "회",
+       "en": "meet, gather"
+      }
+     ]
+    },
+    {
+     "ko": "당첨",
+     "hanja": "當籤",
+     "en": "winning",
+     "grade": "",
+     "pos": "",
+     "example": "1255회 로또 1등 당첨 번호와 자동·수동 당첨자 현황 및 1등 배출점 정보 알려줘",
+     "chars": [
+      {
+       "c": "當",
+       "hun": "마땅할",
+       "eum": "당",
+       "en": ""
+      },
+      {
+       "c": "籤",
+       "hun": "제비",
+       "eum": "첨",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "마이너",
+     "hanja": "",
+     "en": "minor; being minor; being trivial",
+     "grade": "",
+     "pos": "",
+     "example": "‘충격’ 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 “롯데서 선발투수 활약 경력, 마이애미와 마이너 계약”",
+     "chars": []
+    },
+    {
+     "ko": "압박",
+     "hanja": "壓迫",
+     "en": "pressure; oppression",
+     "grade": "",
+     "pos": "",
+     "example": "굿파트너2 : 박해진, 날 선 질문으로 ‘증인’ 이노아 압박하며 유리하게 끌고 가는 재판",
+     "chars": [
+      {
+       "c": "壓",
+       "hun": "누를",
+       "eum": "압",
+       "en": "press"
+      },
+      {
+       "c": "迫",
+       "hun": "핍박할",
+       "eum": "박",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "나라",
+     "hanja": "",
+     "en": "country, nation; government",
+     "grade": "",
+     "pos": "",
+     "example": "'굿파트너2' 장나라, '결혼 무효' 인용 권해효와 악연 되풀이...시청률 하락 14.2%[종합]",
+     "chars": []
+    },
+    {
+     "ko": "수확",
+     "hanja": "收穫",
+     "en": "harvest, crop",
+     "grade": "",
+     "pos": "",
+     "example": "10승 수확하고도 롯데서 방출, 데이비슨 새 행선지 구했다→마이애미 마이너 계약 \"부담 적은 영입\"",
+     "chars": [
+      {
+       "c": "收",
+       "hun": "거둘",
+       "eum": "수",
+       "en": "collect"
+      },
+      {
+       "c": "穫",
+       "hun": "벼 벨",
+       "eum": "확",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "연승",
+     "hanja": "連勝",
+     "en": "successive victories; successive multiplication",
+     "grade": "",
+     "pos": "",
+     "example": "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
+     "chars": [
+      {
+       "c": "連",
+       "hun": "잇닿을",
+       "eum": "련",
+       "en": ""
+      },
+      {
+       "c": "勝",
+       "hun": "이길",
+       "eum": "승",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "승률",
+     "hanja": "勝率",
+     "en": "winrate",
+     "grade": "",
+     "pos": "",
+     "example": "역대 승률 1위도 안세영, 2위도 안세영이었다... 中서도 조명한 위대한 대기록 \"35년간 유지됐던 기록마저 깨뜨렸다\"",
+     "chars": [
+      {
+       "c": "勝",
+       "hun": "이길",
+       "eum": "승",
+       "en": ""
+      },
+      {
+       "c": "率",
+       "hun": "비율",
+       "eum": "률",
+       "en": "rate (also 거느릴 솔: lead)"
+      }
+     ]
+    },
+    {
+     "ko": "현황",
+     "hanja": "現況",
+     "en": "current situation",
+     "grade": "",
+     "pos": "",
+     "example": "1255회 로또 1등 당첨 번호와 자동·수동 당첨자 현황 및 1등 배출점 정보 알려줘",
+     "chars": [
+      {
+       "c": "現",
+       "hun": "나타날",
+       "eum": "현",
+       "en": "appear; present"
+      },
+      {
+       "c": "況",
+       "hun": "",
+       "eum": "",
+       "en": ""
       }
      ]
     }
