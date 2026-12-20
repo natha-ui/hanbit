@@ -1,100 +1,6 @@
 {
- "generated": "2026-12-19T23:21:08Z",
+ "generated": "2026-12-20T23:47:35Z",
  "days": [
-  {
-   "date": "2026-11-19",
-   "topics": [
-    "이혼",
-    "네이버뉴스",
-    "시즌2",
-    "전도연",
-    "올랜도 대 필라데피아",
-    "이적 시장",
-    "축구의 묘미는 역시 ‘바이시클킥’",
-    "nginx",
-    "gemini neon",
-    "수능날 주식"
-   ],
-   "words": [
-    {
-     "ko": "보호",
-     "hanja": "保護",
-     "en": "protection",
-     "grade": "",
-     "pos": "",
-     "example": "개보위, 日과 개인정보보호 협력강화…\"안전한 데이터이동 지원\"",
-     "chars": [
-      {
-       "c": "保",
-       "hun": "지킬",
-       "eum": "보",
-       "en": "protect"
-      },
-      {
-       "c": "護",
-       "hun": "도울",
-       "eum": "호",
-       "en": "protect"
-      }
-     ]
-    },
-    {
-     "ko": "이동",
-     "hanja": "移動",
-     "en": "movement; migration",
-     "grade": "",
-     "pos": "",
-     "example": "원주환경청, 철새 이동기 야생조류 AI 예찰·신고 홍보 강화",
-     "chars": [
-      {
-       "c": "移",
-       "hun": "옮길",
-       "eum": "이",
-       "en": ""
-      },
-      {
-       "c": "動",
-       "hun": "움직일",
-       "eum": "동",
-       "en": "move"
-      }
-     ]
-    },
-    {
-     "ko": "제휴",
-     "hanja": "提携",
-     "en": "alliance, partnership, coalition",
-     "grade": "",
-     "pos": "",
-     "example": "네이버 제휴심사 합격사 '0'… 12월 말 내년 제휴신청 접수",
-     "chars": [
-      {
-       "c": "提",
-       "hun": "끌",
-       "eum": "제",
-       "en": ""
-      },
-      {
-       "c": "携",
-       "hun": "멜",
-       "eum": "휴",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-20",
    "topics": [
@@ -5269,6 +5175,148 @@
        "hun": "",
        "eum": "",
        "en": ""
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "topics": [
+    "자영업",
+    "뉴스",
+    "권소현",
+    "박지성",
+    "아시아나항공",
+    "강진광주고속도로",
+    "골프",
+    "뇌물",
+    "테니스"
+   ],
+   "words": [
+    {
+     "ko": "정지",
+     "hanja": "停止",
+     "en": "stop, halt; suspension, cessation",
+     "grade": "",
+     "pos": "",
+     "example": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+     "chars": [
+      {
+       "c": "停",
+       "hun": "머무를",
+       "eum": "정",
+       "en": "stop"
+      },
+      {
+       "c": "止",
+       "hun": "그칠",
+       "eum": "지",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "자영업",
+     "hanja": "自營業",
+     "en": "self-employment, independent business",
+     "grade": "",
+     "pos": "",
+     "example": "\"퇴직금 들고 뛰어들었다 빚만 남아\"…5060 자영업 줄줄이 폐업하는 이유",
+     "chars": [
+      {
+       "c": "自",
+       "hun": "스스로",
+       "eum": "자",
+       "en": "self"
+      },
+      {
+       "c": "營",
+       "hun": "경영할",
+       "eum": "영",
+       "en": "manage"
+      },
+      {
+       "c": "業",
+       "hun": "업",
+       "eum": "업",
+       "en": "work, business"
+      }
+     ]
+    },
+    {
+     "ko": "고속도로",
+     "hanja": "高速道路",
+     "en": "highway, expressway, freeway",
+     "grade": "",
+     "pos": "",
+     "example": "광주∼강진 고속도로 24일 개통…나들목마다 남도 관광지",
+     "chars": [
+      {
+       "c": "高",
+       "hun": "높을",
+       "eum": "고",
+       "en": "high"
+      },
+      {
+       "c": "速",
+       "hun": "빠를",
+       "eum": "속",
+       "en": "fast"
+      },
+      {
+       "c": "道",
+       "hun": "길",
+       "eum": "도",
+       "en": "road, way"
+      },
+      {
+       "c": "路",
+       "hun": "길",
+       "eum": "로",
+       "en": "road"
+      }
+     ]
+    },
+    {
+     "ko": "테니스",
+     "hanja": "",
+     "en": "tennis",
+     "grade": "",
+     "pos": "",
+     "example": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+     "chars": []
+    },
+    {
+     "ko": "심판",
+     "hanja": "審判",
+     "en": "judgement; referee; umpire",
+     "grade": "",
+     "pos": "",
+     "example": "서울교육청 \"행정심판기간 평균 103일 단축…처리건도 증가\"",
+     "chars": [
+      {
+       "c": "審",
+       "hun": "살필",
+       "eum": "심",
+       "en": ""
+      },
+      {
+       "c": "判",
+       "hun": "판단할",
+       "eum": "판",
+       "en": "judge"
       }
      ]
     }
