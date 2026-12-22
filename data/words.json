@@ -1,87 +1,6 @@
 {
- "generated": "2026-12-20T23:47:35Z",
+ "generated": "2026-12-22T02:20:26Z",
  "days": [
-  {
-   "date": "2026-11-20",
-   "topics": [
-    "물수리",
-    "경기도교육청",
-    "논현동",
-    "이의리",
-    "유니클로",
-    "h&m",
-    "php 취약점",
-    "전북특별자치도교육청",
-    "lpga",
-    "2호선"
-   ],
-   "words": [
-    {
-     "ko": "적발",
-     "hanja": "摘發",
-     "en": "uncovering; catching; red hair",
-     "grade": "",
-     "pos": "",
-     "example": "[수능] 전북 'AI부정행위' 없어…응시방법 위반 등은 적발(종합)",
-     "chars": [
-      {
-       "c": "摘",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "發",
-       "hun": "필",
-       "eum": "발",
-       "en": "bloom; set off"
-      }
-     ]
-    },
-    {
-     "ko": "멸종",
-     "hanja": "滅種",
-     "en": "extinction",
-     "grade": "",
-     "pos": "",
-     "example": "멸종위기 물수리 포착…물고기 사냥 ‘생생’",
-     "chars": [
-      {
-       "c": "滅",
-       "hun": "멸망할",
-       "eum": "멸",
-       "en": ""
-      },
-      {
-       "c": "種",
-       "hun": "씨",
-       "eum": "종",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "사냥",
-     "hanja": "",
-     "en": "hunting",
-     "grade": "",
-     "pos": "",
-     "example": "멸종위기 물수리 포착…물고기 사냥 ‘생생’",
-     "chars": []
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-21",
    "topics": [
@@ -3532,8 +3451,8 @@
       },
       {
        "c": "域",
-       "hun": "",
-       "eum": "",
+       "hun": "지경",
+       "eum": "역",
        "en": ""
       },
       {
@@ -5317,6 +5236,272 @@
        "hun": "판단할",
        "eum": "판",
        "en": "judge"
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "topics": [
+    "주한 미군",
+    "청주시",
+    "동지 팥죽",
+    "새벽배송",
+    "가디 아이젠코트",
+    "접종",
+    "배우",
+    "의원님이 보우하사",
+    "서경석",
+    "삼성중공업"
+   ],
+   "words": [
+    {
+     "ko": "동지",
+     "hanja": "同志",
+     "en": "comrade; winter solstice",
+     "grade": "",
+     "pos": "",
+     "example": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
+     "chars": [
+      {
+       "c": "同",
+       "hun": "한가지",
+       "eum": "동",
+       "en": "same"
+      },
+      {
+       "c": "志",
+       "hun": "뜻",
+       "eum": "지",
+       "en": "will, aim"
+      }
+     ]
+    },
+    {
+     "ko": "팥죽",
+     "hanja": "",
+     "en": "patjuk",
+     "grade": "",
+     "pos": "",
+     "example": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
+     "chars": []
+    },
+    {
+     "ko": "새벽",
+     "hanja": "",
+     "en": "dawn; daybreak; cockcrow (also used to indicate time of the day, approximately from 1:00 a.m. to 3:00 a.m.)",
+     "grade": "",
+     "pos": "",
+     "example": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+     "chars": []
+    },
+    {
+     "ko": "배송",
+     "hanja": "配送",
+     "en": "delivery",
+     "grade": "",
+     "pos": "",
+     "example": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+     "chars": [
+      {
+       "c": "配",
+       "hun": "짝",
+       "eum": "배",
+       "en": ""
+      },
+      {
+       "c": "送",
+       "hun": "보낼",
+       "eum": "송",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "접종",
+     "hanja": "接種",
+     "en": "inoculation, vaccination",
+     "grade": "",
+     "pos": "",
+     "example": "삼척시, 대상포진 접종 60세로 확대…예방 사각지대 축소",
+     "chars": [
+      {
+       "c": "接",
+       "hun": "이을",
+       "eum": "접",
+       "en": ""
+      },
+      {
+       "c": "種",
+       "hun": "씨",
+       "eum": "종",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "향년",
+     "hanja": "享年",
+     "en": "age at time of death",
+     "grade": "",
+     "pos": "",
+     "example": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "chars": [
+      {
+       "c": "享",
+       "hun": "누릴",
+       "eum": "향",
+       "en": ""
+      },
+      {
+       "c": "年",
+       "hun": "해",
+       "eum": "년",
+       "en": "year"
+      }
+     ]
+    },
+    {
+     "ko": "홍보",
+     "hanja": "弘報",
+     "en": "promotion; publicization; publicity",
+     "grade": "",
+     "pos": "",
+     "example": "트럼프는 “미군 철수 가능성”…미 국방부는 한미 연합훈련 ‘홍보’",
+     "chars": [
+      {
+       "c": "弘",
+       "hun": "클",
+       "eum": "홍",
+       "en": ""
+      },
+      {
+       "c": "報",
+       "hun": "알릴",
+       "eum": "보",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "근무",
+     "hanja": "勤務",
+     "en": "work, duty, service (at a company)",
+     "grade": "",
+     "pos": "",
+     "example": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
+     "chars": [
+      {
+       "c": "勤",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "務",
+       "hun": "힘쓸",
+       "eum": "무",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "관객",
+     "hanja": "觀客",
+     "en": "member(s) of an audience",
+     "grade": "",
+     "pos": "",
+     "example": "tvN 판 키웠다…’1298만 관객→2주 연속 세계 1위’ 흥행 보증수표 집결한 韓 드라마",
+     "chars": [
+      {
+       "c": "觀",
+       "hun": "볼",
+       "eum": "관",
+       "en": "view"
+      },
+      {
+       "c": "客",
+       "hun": "손",
+       "eum": "객",
+       "en": "guest"
+      }
+     ]
+    },
+    {
+     "ko": "노사",
+     "hanja": "老師",
+     "en": "an elderly monk; a sage",
+     "grade": "",
+     "pos": "",
+     "example": "울산 노사민정, 산업전환기 노동자 참여 확대 방안 논의",
+     "chars": [
+      {
+       "c": "老",
+       "hun": "늙을",
+       "eum": "로",
+       "en": "old (age)"
+      },
+      {
+       "c": "師",
+       "hun": "스승",
+       "eum": "사",
+       "en": "teacher, expert"
+      }
+     ]
+    },
+    {
+     "ko": "보수",
+     "hanja": "報酬",
+     "en": "reward; pay, wage",
+     "grade": "",
+     "pos": "",
+     "example": "(자카르타=연합뉴스) 손현규 특파원 = 말레이시아 통합정부의 핵심 동맹 세력인 보수 성향의 국민전선(BN)이 정부 지지를 전격 철회했다.",
+     "chars": [
+      {
+       "c": "報",
+       "hun": "알릴",
+       "eum": "보",
+       "en": ""
+      },
+      {
+       "c": "酬",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "구역",
+     "hanja": "區域",
+     "en": "area, zone, precinct; a ward; area; district",
+     "grade": "",
+     "pos": "",
+     "example": "중랑구, 면목본동 모아타운 전구역 사업시행계획 인가 완료",
+     "chars": [
+      {
+       "c": "區",
+       "hun": "구역",
+       "eum": "구",
+       "en": ""
+      },
+      {
+       "c": "域",
+       "hun": "지경",
+       "eum": "역",
+       "en": ""
       }
      ]
     }
