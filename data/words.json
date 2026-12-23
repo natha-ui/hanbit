@@ -1,172 +1,6 @@
 {
- "generated": "2026-12-22T02:20:26Z",
+ "generated": "2026-12-23T00:40:18Z",
  "days": [
-  {
-   "date": "2026-11-21",
-   "topics": [
-    "패딩",
-    "동아일보",
-    "lpga",
-    "공군사관학교",
-    "지스타",
-    "ราคาทองวันนี้",
-    "브루노 마스",
-    "공인회계사",
-    "안양시",
-    "반도체"
-   ],
-   "words": [
-    {
-     "ko": "화물",
-     "hanja": "貨物",
-     "en": "freight, cargo, goods",
-     "grade": "",
-     "pos": "",
-     "example": "경부선 화물열차 5량 탈선에 일반열차 운행 중지…\"수험생 유의해야\"(종합)",
-     "chars": [
-      {
-       "c": "貨",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "物",
-       "hun": "물건",
-       "eum": "물",
-       "en": "thing"
-      }
-     ]
-    },
-    {
-     "ko": "회계사",
-     "hanja": "會計士",
-     "en": "accountant",
-     "grade": "",
-     "pos": "",
-     "example": "“14살이 회계사 시험 합격?”…日서 나온 놀라운 기록",
-     "chars": [
-      {
-       "c": "會",
-       "hun": "모일",
-       "eum": "회",
-       "en": "meet, gather"
-      },
-      {
-       "c": "計",
-       "hun": "셀",
-       "eum": "계",
-       "en": "count, measure"
-      },
-      {
-       "c": "士",
-       "hun": "선비",
-       "eum": "사",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "공인",
-     "hanja": "公認",
-     "en": "official recognition; authorization",
-     "grade": "",
-     "pos": "",
-     "example": "14세에 일본 공인회계사 시험 합격…역대 최연소 기록 경신",
-     "chars": [
-      {
-       "c": "公",
-       "hun": "공평할",
-       "eum": "공",
-       "en": "fair; public"
-      },
-      {
-       "c": "認",
-       "hun": "알",
-       "eum": "인",
-       "en": "recognise"
-      }
-     ]
-    },
-    {
-     "ko": "흑자",
-     "hanja": "黑字",
-     "en": "surplus, in the black",
-     "grade": "",
-     "pos": "",
-     "example": "4년 만에 대중 무역흑자 돌아섰지만…반도체 빼면 적자 확대",
-     "chars": [
-      {
-       "c": "黑",
-       "hun": "검을",
-       "eum": "흑",
-       "en": ""
-      },
-      {
-       "c": "字",
-       "hun": "글자",
-       "eum": "자",
-       "en": "letter, character"
-      }
-     ]
-    },
-    {
-     "ko": "열차",
-     "hanja": "列車",
-     "en": "train",
-     "grade": "",
-     "pos": "",
-     "example": "경부선 화물열차 5량 탈선에 일반열차 운행 중지…\"수험생 유의해야\"(종합)",
-     "chars": [
-      {
-       "c": "列",
-       "hun": "벌일",
-       "eum": "렬",
-       "en": "row, line"
-      },
-      {
-       "c": "車",
-       "hun": "수레",
-       "eum": "차",
-       "en": "vehicle, cart"
-      }
-     ]
-    },
-    {
-     "ko": "건조",
-     "hanja": "建造",
-     "en": "construction; dryness",
-     "grade": "",
-     "pos": "",
-     "example": "서울 동북·서남권에 건조주의보",
-     "chars": [
-      {
-       "c": "建",
-       "hun": "세울",
-       "eum": "건",
-       "en": "build"
-      },
-      {
-       "c": "造",
-       "hun": "지을",
-       "eum": "조",
-       "en": "make"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-22",
    "topics": [
@@ -5504,6 +5338,252 @@
        "en": ""
       }
      ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "topics": [
+    "정미애",
+    "지방이전",
+    "인천e음",
+    "강소휘",
+    "ionq",
+    "보험",
+    "삼성sdi",
+    "불",
+    "군산 한 아파트에서 화재…4명 경상",
+    "nvda"
+   ],
+   "words": [
+    {
+     "ko": "플랫폼",
+     "hanja": "",
+     "en": "platform; platform",
+     "grade": "",
+     "pos": "",
+     "example": "AI로 대출상품 찾는 시대…\"금융 플랫폼 수익 정체 우려\"",
+     "chars": []
+    },
+    {
+     "ko": "분쟁",
+     "hanja": "紛爭",
+     "en": "dispute; conflict",
+     "grade": "",
+     "pos": "",
+     "example": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
+     "chars": [
+      {
+       "c": "紛",
+       "hun": "어지러울",
+       "eum": "분",
+       "en": ""
+      },
+      {
+       "c": "爭",
+       "hun": "다툴",
+       "eum": "쟁",
+       "en": "contend"
+      }
+     ]
+    },
+    {
+     "ko": "총리",
+     "hanja": "總理",
+     "en": "prime minister; premier",
+     "grade": "",
+     "pos": "",
+     "example": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"(종합)",
+     "chars": [
+      {
+       "c": "總",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "理",
+       "hun": "다스릴",
+       "eum": "리",
+       "en": "reason, principle"
+      }
+     ]
+    },
+    {
+     "ko": "규정",
+     "hanja": "規定",
+     "en": "a provision or rule; the definition or specification of something, especially in a law or regulation",
+     "grade": "",
+     "pos": "",
+     "example": "美국방부, 보수정치행사에 군악대원 공연 승인…규정위반 논란",
+     "chars": [
+      {
+       "c": "規",
+       "hun": "법",
+       "eum": "규",
+       "en": "rule"
+      },
+      {
+       "c": "定",
+       "hun": "정할",
+       "eum": "정",
+       "en": "decide, fix"
+      }
+     ]
+    },
+    {
+     "ko": "배구",
+     "hanja": "排球",
+     "en": "volleyball",
+     "grade": "",
+     "pos": "",
+     "example": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+     "chars": [
+      {
+       "c": "排",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "球",
+       "hun": "공",
+       "eum": "구",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "성탄절",
+     "hanja": "聖誕節",
+     "en": "Christmas",
+     "grade": "",
+     "pos": "",
+     "example": "[내일날씨] 성탄절이브 아침 영하권 추위…제주는 늦은 오후부터 비",
+     "chars": [
+      {
+       "c": "聖",
+       "hun": "성스러울",
+       "eum": "성",
+       "en": ""
+      },
+      {
+       "c": "誕",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "節",
+       "hun": "마디",
+       "eum": "절",
+       "en": "joint; season, festival"
+      }
+     ]
+    },
+    {
+     "ko": "집계",
+     "hanja": "集計",
+     "en": "sum; total",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": [
+      {
+       "c": "集",
+       "hun": "모을",
+       "eum": "집",
+       "en": "gather"
+      },
+      {
+       "c": "計",
+       "hun": "셀",
+       "eum": "계",
+       "en": "count, measure"
+      }
+     ]
+    },
+    {
+     "ko": "선보이다",
+     "hanja": "",
+     "en": "to show, present, unveil, display, show off",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "거두다",
+     "hanja": "",
+     "en": "to harvest; to gather; to collect",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "주의",
+     "hanja": "注意",
+     "en": "attention; caution; ideology; -ism",
+     "grade": "",
+     "pos": "",
+     "example": "홋카이도 앞바다 규모 7.4 지진…‘후발 지진 주의 정보’ 세 번째 발표 [현장영상]",
+     "chars": [
+      {
+       "c": "注",
+       "hun": "부을",
+       "eum": "주",
+       "en": "pour"
+      },
+      {
+       "c": "意",
+       "hun": "뜻",
+       "eum": "의",
+       "en": "meaning, intention"
+      }
+     ]
+    },
+    {
+     "ko": "인증",
+     "hanja": "認證",
+     "en": "certification; accreditation",
+     "grade": "",
+     "pos": "",
+     "example": "삼성전자 서울 R&D 캠퍼스, 글로벌 스마트빌딩 인증 최고등급",
+     "chars": [
+      {
+       "c": "認",
+       "hun": "알",
+       "eum": "인",
+       "en": "recognise"
+      },
+      {
+       "c": "證",
+       "hun": "증거",
+       "eum": "증",
+       "en": "proof"
+      }
+     ]
+    },
+    {
+     "ko": "추위",
+     "hanja": "",
+     "en": "cold",
+     "grade": "",
+     "pos": "",
+     "example": "[내일날씨] 성탄절이브 아침 영하권 추위…제주는 늦은 오후부터 비",
+     "chars": []
     }
    ],
    "stories": [],
