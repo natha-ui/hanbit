@@ -1,149 +1,6 @@
 {
- "generated": "2026-12-23T00:40:18Z",
+ "generated": "2026-12-24T00:40:57Z",
  "days": [
-  {
-   "date": "2026-11-22",
-   "topics": [
-    "수출규제",
-    "수험",
-    "인공지능",
-    "털",
-    "군인",
-    "알테오젠",
-    "삼전 닉스",
-    "부동산",
-    "화석연료"
-   ],
-   "words": [
-    {
-     "ko": "부동산",
-     "hanja": "不動産",
-     "en": "real estate; any non-movable property, including land, buildings or portions thereof, and crops",
-     "grade": "",
-     "pos": "",
-     "example": "'경기 안심 부동산' 참여 중개사무소에 스티커…온라인 표시도",
-     "chars": [
-      {
-       "c": "不",
-       "hun": "아닐",
-       "eum": "불",
-       "en": "not"
-      },
-      {
-       "c": "動",
-       "hun": "움직일",
-       "eum": "동",
-       "en": "move"
-      },
-      {
-       "c": "産",
-       "hun": "낳을",
-       "eum": "산",
-       "en": "produce"
-      }
-     ]
-    },
-    {
-     "ko": "금지",
-     "hanja": "禁止",
-     "en": "prohibition, ban",
-     "grade": "",
-     "pos": "",
-     "example": "알테오젠, 美 특허심판 14건 전승 이어 獨 판매금지 해제",
-     "chars": [
-      {
-       "c": "禁",
-       "hun": "금할",
-       "eum": "금",
-       "en": ""
-      },
-      {
-       "c": "止",
-       "hun": "그칠",
-       "eum": "지",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "조직",
-     "hanja": "組織",
-     "en": "organization, structure; tissue",
-     "grade": "",
-     "pos": "",
-     "example": "LG유플러스, 2027년 조직개편…AI 사업 중심으로 판 바꾼다",
-     "chars": [
-      {
-       "c": "組",
-       "hun": "짤",
-       "eum": "조",
-       "en": "assemble; group"
-      },
-      {
-       "c": "織",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "연료",
-     "hanja": "燃料",
-     "en": "fuel",
-     "grade": "",
-     "pos": "",
-     "example": "기후총회 합의 난항…화석연료 퇴출·기후재원 놓고 결렬 위기",
-     "chars": [
-      {
-       "c": "燃",
-       "hun": "탈",
-       "eum": "연",
-       "en": ""
-      },
-      {
-       "c": "料",
-       "hun": "헤아릴",
-       "eum": "료",
-       "en": "material; fee"
-      }
-     ]
-    },
-    {
-     "ko": "인근",
-     "hanja": "隣近",
-     "en": "vicinity, environs",
-     "grade": "",
-     "pos": "",
-     "example": "홍대입구역 인근서 3중 추돌로 버스 인도 돌진…6명 경상",
-     "chars": [
-      {
-       "c": "隣",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "近",
-       "hun": "가까울",
-       "eum": "근",
-       "en": "near"
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-23",
    "topics": [
@@ -5584,6 +5441,174 @@
      "pos": "",
      "example": "[내일날씨] 성탄절이브 아침 영하권 추위…제주는 늦은 오후부터 비",
      "chars": []
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "topics": [
+    "고현정",
+    "주주",
+    "용인시",
+    "원자력 잠수함",
+    "이현중",
+    "이더리움",
+    "미세먼지",
+    "결혼식",
+    "항공사",
+    "산타"
+   ],
+   "words": [
+    {
+     "ko": "산타",
+     "hanja": "",
+     "en": "Santa",
+     "grade": "",
+     "pos": "",
+     "example": "한국에 4분 머물며 선물 2000만개 뿌린 산타…올해 선물은",
+     "chars": []
+    },
+    {
+     "ko": "사무",
+     "hanja": "",
+     "en": "office work, clerical work",
+     "grade": "",
+     "pos": "",
+     "example": "51층 이상 건축 허가…특례시 사무이양 대비하는 용인시",
+     "chars": []
+    },
+    {
+     "ko": "게시판",
+     "hanja": "揭示板",
+     "en": "bulletin board; forum",
+     "grade": "",
+     "pos": "",
+     "example": "[게시판] 비레디, 육군 32사단에 1억3천만원 상당 화장품 기부",
+     "chars": [
+      {
+       "c": "揭",
+       "hun": "높이 들",
+       "eum": "게",
+       "en": ""
+      },
+      {
+       "c": "示",
+       "hun": "보일",
+       "eum": "시",
+       "en": "show"
+      },
+      {
+       "c": "板",
+       "hun": "널",
+       "eum": "판",
+       "en": "board"
+      }
+     ]
+    },
+    {
+     "ko": "전체",
+     "hanja": "全體",
+     "en": "the whole",
+     "grade": "",
+     "pos": "",
+     "example": "국방부, 핵추진잠수함 범정부협의체 제3차 전체회의 개최",
+     "chars": [
+      {
+       "c": "全",
+       "hun": "온전",
+       "eum": "전",
+       "en": "whole"
+      },
+      {
+       "c": "體",
+       "hun": "몸",
+       "eum": "체",
+       "en": "body"
+      }
+     ]
+    },
+    {
+     "ko": "입성",
+     "hanja": "入聲",
+     "en": "entering tone",
+     "grade": "",
+     "pos": "",
+     "example": "2% 모자랐던 쇼케이스‥'꿈의 무대 입성할까?'",
+     "chars": [
+      {
+       "c": "入",
+       "hun": "들",
+       "eum": "입",
+       "en": "enter"
+      },
+      {
+       "c": "聲",
+       "hun": "소리",
+       "eum": "성",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "전달",
+     "hanja": "傳達",
+     "en": "last month; the month before; transmission, communication",
+     "grade": "",
+     "pos": "",
+     "example": "쿠팡, 전국 어린이 1천여명에 크리스마스 선물 전달",
+     "chars": [
+      {
+       "c": "傳",
+       "hun": "전할",
+       "eum": "전",
+       "en": "pass on"
+      },
+      {
+       "c": "達",
+       "hun": "통달할",
+       "eum": "달",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "결혼식",
+     "hanja": "結婚式",
+     "en": "wedding ceremony",
+     "grade": "",
+     "pos": "",
+     "example": "하정우♥차정원 결혼식 ‘민폐 하객’ 고현정, 드레스 덕이 아니었네…바지 입어도 미스코리아 34번",
+     "chars": [
+      {
+       "c": "結",
+       "hun": "맺을",
+       "eum": "결",
+       "en": "tie; conclude"
+      },
+      {
+       "c": "婚",
+       "hun": "혼인할",
+       "eum": "혼",
+       "en": "marry"
+      },
+      {
+       "c": "式",
+       "hun": "법",
+       "eum": "식",
+       "en": "form, ceremony"
+      }
+     ]
     }
    ],
    "stories": [],
