@@ -1,78 +1,6 @@
 {
- "generated": "2026-12-24T00:40:57Z",
+ "generated": "2026-12-25T00:36:31Z",
  "days": [
-  {
-   "date": "2026-11-23",
-   "topics": [
-    "강금실",
-    "스쿠발",
-    "정유라",
-    "김하성",
-    "조세호",
-    "나스닥 선물",
-    "편지",
-    "atalanta vs inter",
-    "대학",
-    "로스앤젤레스 fc"
-   ],
-   "words": [
-    {
-     "ko": "탄핵",
-     "hanja": "彈劾",
-     "en": "impeachment",
-     "grade": "",
-     "pos": "",
-     "example": "장동혁 \"대법원장 탄핵, 李대통령 재판 재개 마중물 될 것\"",
-     "chars": [
-      {
-       "c": "彈",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "劾",
-       "hun": "꾸짖을",
-       "eum": "핵",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "교체",
-     "hanja": "交替",
-     "en": "change; replacement; substitution",
-     "grade": "",
-     "pos": "",
-     "example": "이종석 국정원장 교체될 듯, 후임에 강금실 유력",
-     "chars": [
-      {
-       "c": "交",
-       "hun": "사귈",
-       "eum": "교",
-       "en": "exchange, befriend"
-      },
-      {
-       "c": "替",
-       "hun": "바꿀",
-       "eum": "체",
-       "en": ""
-      }
-     ]
-    }
-   ],
-   "stories": [],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-24",
    "topics": [
@@ -5607,6 +5535,131 @@
        "hun": "법",
        "eum": "식",
        "en": "form, ceremony"
+      }
+     ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "topics": [
+    "배당",
+    "해병대",
+    "연기금",
+    "양양군",
+    "동원그룹",
+    "다윈 누녜스",
+    "삼성역",
+    "류현진",
+    "강진광주고속도로",
+    "이가 시비옹테크"
+   ],
+   "words": [
+    {
+     "ko": "개통",
+     "hanja": "開通",
+     "en": "opening",
+     "grade": "",
+     "pos": "",
+     "example": "설악산 오색케이블카 핵심 인허가 대법원서 적법 확정…사업비 53% 증가·2031년 개통 목표",
+     "chars": [
+      {
+       "c": "開",
+       "hun": "열",
+       "eum": "개",
+       "en": "open"
+      },
+      {
+       "c": "通",
+       "hun": "통할",
+       "eum": "통",
+       "en": "pass through"
+      }
+     ]
+    },
+    {
+     "ko": "책임",
+     "hanja": "責任",
+     "en": "responsibility, duty",
+     "grade": "",
+     "pos": "",
+     "example": "[줌in제주] 공공기관 유치 참패…홀대론 넘어 커지는 '책임론'",
+     "chars": [
+      {
+       "c": "責",
+       "hun": "꾸짖을",
+       "eum": "책",
+       "en": ""
+      },
+      {
+       "c": "任",
+       "hun": "맡길",
+       "eum": "임",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "배당",
+     "hanja": "配當",
+     "en": "dividend; distribution; allocation",
+     "grade": "",
+     "pos": "",
+     "example": "삼성전자 배당 많이 나온다고 좋아했다가 건보료 폭탄 맞은 60대",
+     "chars": [
+      {
+       "c": "配",
+       "hun": "짝",
+       "eum": "배",
+       "en": ""
+      },
+      {
+       "c": "當",
+       "hun": "마땅할",
+       "eum": "당",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "꼴찌",
+     "hanja": "",
+     "en": "the worst, last, bottom; worst performer, tailender, backmarker",
+     "grade": "",
+     "pos": "",
+     "example": "'크리스마스 꼴찌' 맨유 살릴 구세주가 미국에 있다? 스콜스의 파격 제안 \"38세 레반도프스키 임대로 데려와\"",
+     "chars": []
+    },
+    {
+     "ko": "충돌",
+     "hanja": "衝突",
+     "en": "head-on collision; collision, clash, conflict",
+     "grade": "",
+     "pos": "",
+     "example": "진도 동거차도 해상서 화물선끼리 충돌…벙커C유 유출(종합)",
+     "chars": [
+      {
+       "c": "衝",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "突",
+       "hun": "갑자기",
+       "eum": "돌",
+       "en": ""
       }
      ]
     }
