@@ -1,334 +1,6 @@
 {
- "generated": "2026-12-25T00:36:31Z",
+ "generated": "2026-12-26T00:27:30Z",
  "days": [
-  {
-   "date": "2026-11-24",
-   "topics": [
-    "대전 서남부 종합스포츠타운",
-    "그랜드 테프트 오토 vi",
-    "GTA 6가 증명한 30프레임의 가치",
-    "12월 3일",
-    "중고",
-    "삼성전자 임원 인사",
-    "장학금",
-    "반포자이",
-    "윤하정",
-    "k9 자주포"
-   ],
-   "words": [
-    {
-     "ko": "후보자",
-     "hanja": "候補者",
-     "en": "applicant, candidate",
-     "grade": "",
-     "pos": "",
-     "example": "국세청장 후보자 \"자녀 학업 문제 정리되면 이문동 집 입주\"",
-     "chars": [
-      {
-       "c": "候",
-       "hun": "기후",
-       "eum": "후",
-       "en": ""
-      },
-      {
-       "c": "補",
-       "hun": "도울",
-       "eum": "보",
-       "en": ""
-      },
-      {
-       "c": "者",
-       "hun": "놈",
-       "eum": "자",
-       "en": "person (who does)"
-      }
-     ]
-    },
-    {
-     "ko": "장학금",
-     "hanja": "奬學金",
-     "en": "scholarship",
-     "grade": "",
-     "pos": "",
-     "example": "계룡장학재단, 전국체전 대전 우수입상자 장학금 수여…“체육 인재 성장 응원\"",
-     "chars": [
-      {
-       "c": "奬",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      },
-      {
-       "c": "學",
-       "hun": "배울",
-       "eum": "학",
-       "en": "learn"
-      },
-      {
-       "c": "金",
-       "hun": "쇠",
-       "eum": "금",
-       "en": "metal; gold (also the surname 김)"
-      }
-     ]
-    },
-    {
-     "ko": "성과",
-     "hanja": "成果",
-     "en": "result; outcome; fruits; product",
-     "grade": "",
-     "pos": "",
-     "example": "[게시판] 국립보건연구원, 인체자원 활용 우수성과 공유 심포지엄",
-     "chars": [
-      {
-       "c": "成",
-       "hun": "이룰",
-       "eum": "성",
-       "en": "achieve"
-      },
-      {
-       "c": "果",
-       "hun": "실과",
-       "eum": "과",
-       "en": "fruit; result"
-      }
-     ]
-    },
-    {
-     "ko": "기반",
-     "hanja": "基盤",
-     "en": "base, foundation",
-     "grade": "",
-     "pos": "",
-     "example": "중고나라, '지도 기반 상품 탐색' 기능 도입",
-     "chars": [
-      {
-       "c": "基",
-       "hun": "터",
-       "eum": "기",
-       "en": ""
-      },
-      {
-       "c": "盤",
-       "hun": "",
-       "eum": "",
-       "en": ""
-      }
-     ]
-    },
-    {
-     "ko": "도입",
-     "hanja": "導入",
-     "en": "introduction",
-     "grade": "",
-     "pos": "",
-     "example": "중고나라, '지도 기반 상품 탐색' 기능 도입",
-     "chars": [
-      {
-       "c": "導",
-       "hun": "인도할",
-       "eum": "도",
-       "en": "guide, conduct"
-      },
-      {
-       "c": "入",
-       "hun": "들",
-       "eum": "입",
-       "en": "enter"
-      }
-     ]
-    },
-    {
-     "ko": "인재",
-     "hanja": "人材",
-     "en": "talented person",
-     "grade": "",
-     "pos": "",
-     "example": "삼성전자, 임원 131명 승진 인사…HBM·로봇 핵심 인재 중용",
-     "chars": [
-      {
-       "c": "人",
-       "hun": "사람",
-       "eum": "인",
-       "en": "person"
-      },
-      {
-       "c": "材",
-       "hun": "재목",
-       "eum": "재",
-       "en": "timber, material"
-      }
-     ]
-    },
-    {
-     "ko": "조성",
-     "hanja": "組成",
-     "en": "composition; constitution",
-     "grade": "",
-     "pos": "",
-     "example": "파주 미래농업 혁신타운 조성 본격화…경기일보, 농업기술센터 이전 토론회",
-     "chars": [
-      {
-       "c": "組",
-       "hun": "짤",
-       "eum": "조",
-       "en": "assemble; group"
-      },
-      {
-       "c": "成",
-       "hun": "이룰",
-       "eum": "성",
-       "en": "achieve"
-      }
-     ]
-    }
-   ],
-   "stories": [
-    {
-     "title": "문화방송",
-     "en": "",
-     "lvl": 4,
-     "lines": [
-      [
-       "문화방송(文化放送, 영어: Munhwa Broadcasting Corporation, 약칭 MBC)은 서울특별시에 본사를 둔 대한민국의 지상파 방송사이다.",
-       ""
-      ],
-      [
-       "1961년 12월 2일 서울에서 라디오 방송을 시작했고, 1969년 8월 8일 텔레비전 방송을 개시하였다.",
-       ""
-      ],
-      [
-       "텔레비전 채널 MBC TV와 라디오 채널 표준FM·FM4U를 운영하며, 전국 16개 지역 계열사와 함께 방송망을 구성한다.",
-       ""
-      ],
-      [
-       "자회사 MBC 플러스와 아이엠비씨를 통해 유료 방송 채널과 인터넷 사업도 한다.",
-       ""
-      ],
-      [
-       "본사는 2014년 여의도에서 서울 마포구 상암동의 상암 MBC 사옥으로 옮겼다.",
-       ""
-      ]
-     ],
-     "vocab": [
-      [
-       "약칭",
-       "略稱",
-       "abbreviation"
-      ],
-      [
-       "본사",
-       "本社",
-       "headquarters"
-      ],
-      [
-       "방송사",
-       "放送社",
-       "broadcast station, broadcast company"
-      ],
-      [
-       "라디오",
-       "",
-       "radio"
-      ],
-      [
-       "방송",
-       "放送",
-       "broadcasting; a specific broadcast; a radio or television program"
-      ],
-      [
-       "시작",
-       "始作",
-       "start, beginning; composition of poetry"
-      ],
-      [
-       "텔레비전",
-       "",
-       "television"
-      ],
-      [
-       "개시",
-       "開始",
-       "start; beginning"
-      ],
-      [
-       "채널",
-       "",
-       "channel (communications)"
-      ]
-     ],
-     "quiz": [],
-     "source": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
-     "license": "Text from Korean Wikipedia, CC BY-SA 4.0",
-     "chars": [
-      {
-       "c": "略",
-       "hun": "간략할",
-       "eum": "략",
-       "en": "brief; plan"
-      },
-      {
-       "c": "稱",
-       "hun": "일컬을",
-       "eum": "칭",
-       "en": "call; balance"
-      },
-      {
-       "c": "本",
-       "hun": "근본",
-       "eum": "본",
-       "en": "root, origin"
-      },
-      {
-       "c": "社",
-       "hun": "모일",
-       "eum": "사",
-       "en": "society, company"
-      },
-      {
-       "c": "放",
-       "hun": "놓을",
-       "eum": "방",
-       "en": "release"
-      },
-      {
-       "c": "送",
-       "hun": "보낼",
-       "eum": "송",
-       "en": ""
-      },
-      {
-       "c": "始",
-       "hun": "비로소",
-       "eum": "시",
-       "en": "begin"
-      },
-      {
-       "c": "作",
-       "hun": "지을",
-       "eum": "작",
-       "en": "make"
-      },
-      {
-       "c": "開",
-       "hun": "열",
-       "eum": "개",
-       "en": "open"
-      }
-     ]
-    }
-   ],
-   "subjects": {
-    "math": [],
-    "science": [],
-    "engineering": [],
-    "business": [],
-    "culture": [],
-    "philosophy": [],
-    "history": [],
-    "medicine": []
-   }
-  },
   {
    "date": "2026-11-25",
    "topics": [
@@ -5662,6 +5334,74 @@
        "en": ""
       }
      ]
+    }
+   ],
+   "stories": [],
+   "subjects": {
+    "math": [],
+    "science": [],
+    "engineering": [],
+    "business": [],
+    "culture": [],
+    "philosophy": [],
+    "history": [],
+    "medicine": []
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "topics": [
+    "오은영",
+    "드라마",
+    "헌법",
+    "루이바오",
+    "도널드 j. 트럼프",
+    "안유진",
+    "매일경제신문",
+    "적금",
+    "sk하이닉스",
+    "육군"
+   ],
+   "words": [
+    {
+     "ko": "기하다",
+     "hanja": "",
+     "en": "to set as a time for something to begin; to aim for, to pursue (perfection, caution, quality, etc.)",
+     "grade": "",
+     "pos": "",
+     "example": "",
+     "chars": []
+    },
+    {
+     "ko": "현혹",
+     "hanja": "眩惑",
+     "en": "beguilement; dazzlement",
+     "grade": "",
+     "pos": "",
+     "example": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
+     "chars": [
+      {
+       "c": "眩",
+       "hun": "",
+       "eum": "",
+       "en": ""
+      },
+      {
+       "c": "惑",
+       "hun": "미혹할",
+       "eum": "혹",
+       "en": ""
+      }
+     ]
+    },
+    {
+     "ko": "테러",
+     "hanja": "",
+     "en": "act of terrorism; terrorism",
+     "grade": "",
+     "pos": "",
+     "example": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
+     "chars": []
     }
    ],
    "stories": [],
